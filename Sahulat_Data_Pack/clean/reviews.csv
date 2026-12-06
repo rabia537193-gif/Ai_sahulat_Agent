@@ -1,0 +1,2275 @@
+review_id,booking_id,rating,comment,reviewed_at
+R000004,B000004,4,"Very professional, came on time.",2025-01-08
+R000005,B000005,2,Booking cancelled without informing me.,2025-01-05
+R000006,B000006,4,"Great experience, highly recommended.",2025-01-08
+R000017,B000017,5,"Excellent service, will book again.",2025-01-07
+R000023,B000023,4,"Bohat acha kaam kiya, shukriya!",2025-01-08
+R000027,B000027,3,"Theek tha, aur behtar ho sakta hai.",2025-01-09
+R000028,B000028,1,Overcharged compared to the app price.,2025-01-04
+R000030,B000030,1,Booking cancelled without informing me.,2025-01-04
+R000031,B000031,3,"Theek tha, aur behtar ho sakta hai.",2025-01-08
+R000034,B000034,4,"Excellent service, will book again.",2025-01-09
+R000037,B000037,2,"Kaam adhoora chhor diya, refund chahiye.",2025-01-06
+R000041,B000041,3,"Theek tha, aur behtar ho sakta hai.",2025-01-05
+R000042,B000042,4,"Excellent service, will book again.",2025-01-06
+R000044,B000044,2,"Kaam adhoora chhor diya, refund chahiye.",2025-01-05
+R000047,B000047,4,"Bohat acha kaam kiya, shukriya!",2025-01-10
+R000049,B000049,2,Rude behaviour and poor quality work.,2025-01-06
+R000056,B000056,4,"Very professional, came on time.",2025-01-09
+R000057,B000057,4,Technician was polite and quick.,2025-01-09
+R000069,B000069,5,Technician was polite and quick.,2025-01-06
+R000070,B000070,5,"Great experience, highly recommended.",2025-01-11
+R000073,B000073,4,"Bohat acha kaam kiya, shukriya!",2025-01-13
+R000076,B000076,5,"Bohat acha kaam kiya, shukriya!",2025-01-12
+R000079,B000079,1,Rude behaviour and poor quality work.,2025-01-11
+R000081,B000081,5,Technician was polite and quick.,2025-01-09
+R000091,B000091,5,"Bohat acha kaam kiya, shukriya!",2025-01-10
+R000095,B000095,5,"Bohat acha kaam kiya, shukriya!",2025-01-15
+R000103,B000103,5,Technician was polite and quick.,2025-01-16
+R000108,B000108,5,"Very professional, came on time.",2025-01-14
+R000109,B000109,4,"Excellent service, will book again.",2025-01-11
+R000110,B000110,5,"Bohat acha kaam kiya, shukriya!",2025-01-11
+R000113,B000113,5,"Bohat acha kaam kiya, shukriya!",2025-01-14
+R000122,B000122,4,"Excellent service, will book again.",2025-01-14
+R000123,B000123,2,"Came 2 hours late, very disappointing.",2025-01-16
+R000126,B000126,2,Rude behaviour and poor quality work.,2025-01-16
+R000128,B000128,2,"Kaam adhoora chhor diya, refund chahiye.",2025-01-17
+R000138,B000138,2,"Kaam adhoora chhor diya, refund chahiye.",2025-01-17
+R000142,B000142,3,Average experience.,2025-01-17
+R000145,B000145,4,"Great experience, highly recommended.",2025-01-19
+R000147,B000147,4,"Bohat acha kaam kiya, shukriya!",2025-01-18
+R000150,B000150,5,"Very professional, came on time.",2025-01-17
+R000159,B000159,5,"Excellent service, will book again.",2025-01-17
+R000161,B000161,4,"Bohat acha kaam kiya, shukriya!",2025-01-22
+R000165,B000165,4,"Bohat acha kaam kiya, shukriya!",2025-01-16
+R000166,B000166,1,"Kaam adhoora chhor diya, refund chahiye.",2025-01-17
+R000170,B000170,1,Rude behaviour and poor quality work.,2025-01-18
+R000171,B000171,5,Technician was polite and quick.,2025-01-21
+R000177,B000177,4,"Bohat acha kaam kiya, shukriya!",2025-01-18
+R000178,B000178,4,"Bohat acha kaam kiya, shukriya!",2025-01-23
+R000179,B000179,5,"Very professional, came on time.",2025-01-21
+R000181,B000181,5,"Very professional, came on time.",2025-01-24
+R000183,B000183,3,Service was okay.,2025-01-19
+R000185,B000185,5,"Excellent service, will book again.",2025-01-22
+R000186,B000186,4,"Bohat acha kaam kiya, shukriya!",2025-01-25
+R000188,B000188,4,"Excellent service, will book again.",2025-01-19
+R000194,B000194,2,Overcharged compared to the app price.,2025-01-25
+R000195,B000195,5,"Very professional, came on time.",2025-01-24
+R000196,B000196,5,"Great experience, highly recommended.",2025-01-22
+R000203,B000203,3,Service was okay.,2025-01-23
+R000204,B000204,5,"Bohat acha kaam kiya, shukriya!",2025-01-23
+R000207,B000207,5,"Very professional, came on time.",2025-01-22
+R000212,B000212,4,"Excellent service, will book again.",2025-01-21
+R000217,B000217,4,"Very professional, came on time.",2025-01-26
+R000222,B000222,5,"Very professional, came on time.",2025-01-24
+R000225,B000225,5,"Very professional, came on time.",2025-01-29
+R000228,B000228,3,"Theek tha, aur behtar ho sakta hai.",2025-01-27
+R000231,B000231,4,"Very professional, came on time.",2025-01-24
+R000232,B000232,4,"Bohat acha kaam kiya, shukriya!",2025-01-24
+R000233,B000233,5,"Excellent service, will book again.",2025-01-28
+R000235,B000235,1,"Came 2 hours late, very disappointing.",2025-01-29
+R000236,B000236,4,Technician was polite and quick.,2025-01-25
+R000238,B000238,3,"Theek tha, aur behtar ho sakta hai.",2025-01-28
+R000241,B000241,5,Technician was polite and quick.,2025-01-28
+R000242,B000242,2,Booking cancelled without informing me.,2025-01-28
+R000243,B000243,5,Technician was polite and quick.,2025-01-31
+R000244,B000244,4,"Bohat acha kaam kiya, shukriya!",2025-01-26
+R000246,B000246,5,"Excellent service, will book again.",2025-01-29
+R000251,B000251,5,"Excellent service, will book again.",2025-01-28
+R000253,B000253,4,"Great experience, highly recommended.",2025-01-30
+R000255,B000255,4,Technician was polite and quick.,2025-01-31
+R000262,B000262,4,"Great experience, highly recommended.",2025-01-28
+R000263,B000263,5,"Excellent service, will book again.",2025-01-30
+R000275,B000275,5,"Excellent service, will book again.",2025-02-01
+R000276,B000276,3,Average experience.,2025-01-30
+R000280,B000280,2,Overcharged compared to the app price.,2025-02-03
+R000284,B000284,5,Technician was polite and quick.,2025-01-29
+R000286,B000286,5,"Very professional, came on time.",2025-02-01
+R000287,B000287,5,"Bohat acha kaam kiya, shukriya!",2025-01-29
+R000289,B000289,3,"Theek tha, aur behtar ho sakta hai.",2025-01-31
+R000291,B000291,3,"Theek tha, aur behtar ho sakta hai.",2025-02-05
+R000294,B000294,4,"Very professional, came on time.",2025-01-31
+R000295,B000295,3,Service was okay.,2025-02-04
+R000297,B000297,5,"Excellent service, will book again.",2025-02-05
+R000298,B000298,4,"Bohat acha kaam kiya, shukriya!",2025-02-02
+R000300,B000300,5,"Bohat acha kaam kiya, shukriya!",2025-02-02
+R000301,B000301,3,"Theek tha, aur behtar ho sakta hai.",2025-02-02
+R000304,B000304,5,"Excellent service, will book again.",2025-02-04
+R000309,B000309,5,"Excellent service, will book again.",2025-02-04
+R000314,B000314,1,Overcharged compared to the app price.,2025-02-07
+R000317,B000317,4,"Great experience, highly recommended.",2025-02-03
+R000319,B000319,5,"Great experience, highly recommended.",2025-02-04
+R000325,B000325,1,Booking cancelled without informing me.,2025-02-03
+R000328,B000328,5,"Bohat acha kaam kiya, shukriya!",2025-02-02
+R000342,B000342,3,Service was okay.,2025-02-07
+R000344,B000344,5,"Great experience, highly recommended.",2025-02-05
+R000349,B000349,5,"Very professional, came on time.",2025-02-08
+R000351,B000351,3,Service was okay.,2025-02-06
+R000353,B000353,3,Average experience.,2025-02-04
+R000356,B000356,5,"Great experience, highly recommended.",2025-02-06
+R000357,B000357,5,"Very professional, came on time.",2025-02-08
+R000361,B000361,5,"Excellent service, will book again.",2025-02-09
+R000366,B000366,1,"Kaam adhoora chhor diya, refund chahiye.",2025-02-11
+R000369,B000369,5,"Bohat acha kaam kiya, shukriya!",2025-02-07
+R000373,B000373,2,"Came 2 hours late, very disappointing.",2025-02-07
+R000375,B000375,4,"Bohat acha kaam kiya, shukriya!",2025-02-13
+R000376,B000376,5,"Great experience, highly recommended.",2025-02-07
+R000377,B000377,5,"Great experience, highly recommended.",2025-02-07
+R000378,B000378,2,"Kaam adhoora chhor diya, refund chahiye.",2025-02-10
+R000379,B000379,5,"Great experience, highly recommended.",2025-02-13
+R000383,B000383,4,"Great experience, highly recommended.",2025-02-13
+R000386,B000386,5,"Bohat acha kaam kiya, shukriya!",2025-02-08
+R000389,B000389,2,Overcharged compared to the app price.,2025-02-13
+R000393,B000393,4,"Very professional, came on time.",2025-02-15
+R000398,B000398,5,Technician was polite and quick.,2025-02-15
+R000399,B000399,5,"Very professional, came on time.",2025-02-11
+R000400,B000400,1,Overcharged compared to the app price.,2025-02-11
+R000406,B000406,1,Overcharged compared to the app price.,2025-02-12
+R000410,B000410,4,Technician was polite and quick.,2025-02-09
+R000411,B000411,2,Overcharged compared to the app price.,2025-02-15
+R000413,B000413,5,"Bohat acha kaam kiya, shukriya!",2025-02-12
+R000426,B000426,4,"Great experience, highly recommended.",2025-02-18
+R000430,B000430,3,Service was okay.,2025-02-14
+R000432,B000432,4,"Great experience, highly recommended.",2025-02-13
+R000442,B000442,5,"Excellent service, will book again.",2025-02-20
+R000444,B000444,2,Booking cancelled without informing me.,2025-02-19
+R000445,B000445,5,Technician was polite and quick.,2025-02-16
+R000448,B000448,3,Service was okay.,2025-02-14
+R000451,B000451,5,"Great experience, highly recommended.",2025-02-19
+R000457,B000457,5,"Excellent service, will book again.",2025-02-16
+R000458,B000458,5,"Excellent service, will book again.",2025-02-18
+R000461,B000461,4,"Great experience, highly recommended.",2025-02-19
+R000463,B000463,3,Service was okay.,2025-02-18
+R000464,B000464,4,Technician was polite and quick.,2025-02-16
+R000466,B000466,3,Service was okay.,2025-02-17
+R000467,B000467,1,"Kaam adhoora chhor diya, refund chahiye.",2025-02-21
+R000468,B000468,1,Booking cancelled without informing me.,2025-02-17
+R000469,B000469,3,Average experience.,2025-02-21
+R000471,B000471,3,Average experience.,2025-02-17
+R000472,B000472,5,"Very professional, came on time.",2025-02-19
+R000473,B000473,2,"Came 2 hours late, very disappointing.",2025-02-23
+R000475,B000475,5,Technician was polite and quick.,2025-02-18
+R000480,B000480,5,Technician was polite and quick.,2025-02-21
+R000482,B000482,4,"Very professional, came on time.",2025-02-19
+R000488,B000488,4,"Excellent service, will book again.",2025-02-21
+R000490,B000490,4,"Great experience, highly recommended.",2025-02-22
+R000495,B000495,4,"Great experience, highly recommended.",2025-02-22
+R000496,B000496,2,Booking cancelled without informing me.,2025-02-24
+R000499,B000499,5,"Great experience, highly recommended.",2025-02-20
+R000501,B000501,5,"Excellent service, will book again.",2025-02-21
+R000504,B000504,1,Rude behaviour and poor quality work.,2025-02-27
+R000505,B000505,4,"Bohat acha kaam kiya, shukriya!",2025-02-27
+R000511,B000511,5,"Very professional, came on time.",2025-02-27
+R000512,B000512,5,"Bohat acha kaam kiya, shukriya!",2025-02-26
+R000518,B000518,4,"Excellent service, will book again.",2025-02-24
+R000520,B000520,1,Booking cancelled without informing me.,2025-02-25
+R000522,B000522,4,"Great experience, highly recommended.",2025-02-27
+R000524,B000524,5,Technician was polite and quick.,2025-02-25
+R000530,B000530,4,"Very professional, came on time.",2025-03-01
+R000532,B000532,5,Technician was polite and quick.,2025-02-28
+R000542,B000542,4,"Excellent service, will book again.",2025-03-02
+R000545,B000545,2,Booking cancelled without informing me.,2025-03-03
+R000547,B000547,2,"Kaam adhoora chhor diya, refund chahiye.",2025-03-01
+R000548,B000548,1,Booking cancelled without informing me.,2025-02-27
+R000555,B000555,5,Technician was polite and quick.,2025-02-28
+R000559,B000559,4,Technician was polite and quick.,2025-02-26
+R000565,B000565,2,"Came 2 hours late, very disappointing.",2025-03-02
+R000570,B000570,3,Service was okay.,2025-03-01
+R000577,B000577,5,"Very professional, came on time.",2025-03-05
+R000582,B000582,3,"Theek tha, aur behtar ho sakta hai.",2025-03-01
+R000583,B000583,5,"Excellent service, will book again.",2025-03-03
+R000584,B000584,1,Rude behaviour and poor quality work.,2025-03-01
+R000593,B000593,1,Overcharged compared to the app price.,2025-03-08
+R000597,B000597,5,"Very professional, came on time.",2025-03-03
+R000598,B000598,4,"Great experience, highly recommended.",2025-03-07
+R000602,B000602,2,Overcharged compared to the app price.,2025-03-03
+R000608,B000608,4,"Bohat acha kaam kiya, shukriya!",2025-03-07
+R000611,B000611,4,"Great experience, highly recommended.",2025-03-03
+R000614,B000614,5,"Bohat acha kaam kiya, shukriya!",2025-03-04
+R000616,B000616,5,"Excellent service, will book again.",2025-03-05
+R000618,B000618,4,"Great experience, highly recommended.",2025-03-06
+R000622,B000622,5,"Very professional, came on time.",2025-03-08
+R000623,B000623,5,"Bohat acha kaam kiya, shukriya!",2025-03-04
+R000625,B000625,3,"Theek tha, aur behtar ho sakta hai.",2025-03-05
+R000627,B000627,5,"Excellent service, will book again.",2025-03-08
+R000630,B000630,3,Service was okay.,2025-03-05
+R000636,B000636,4,"Excellent service, will book again.",2025-03-08
+R000638,B000638,2,Rude behaviour and poor quality work.,2025-03-09
+R000644,B000644,5,"Excellent service, will book again.",2025-03-13
+R000652,B000652,1,Booking cancelled without informing me.,2025-03-14
+R000653,B000653,2,Rude behaviour and poor quality work.,2025-03-09
+R000655,B000655,3,Average experience.,2025-03-10
+R000656,B000656,1,Overcharged compared to the app price.,2025-03-11
+R000658,B000658,5,"Excellent service, will book again.",2025-03-15
+R000659,B000659,3,Service was okay.,2025-03-15
+R000670,B000670,3,"Theek tha, aur behtar ho sakta hai.",2025-03-12
+R000673,B000673,2,Rude behaviour and poor quality work.,2025-03-16
+R000674,B000674,3,"Theek tha, aur behtar ho sakta hai.",2025-03-10
+R000679,B000679,1,Overcharged compared to the app price.,2025-03-11
+R000684,B000684,4,"Great experience, highly recommended.",2025-03-13
+R000686,B000686,5,"Great experience, highly recommended.",2025-03-14
+R000689,B000689,4,"Bohat acha kaam kiya, shukriya!",2025-03-15
+R000699,B000699,5,Technician was polite and quick.,2025-03-12
+R000705,B000705,1,Rude behaviour and poor quality work.,2025-03-14
+R000708,B000708,5,"Excellent service, will book again.",2025-03-18
+R000709,B000709,3,Average experience.,2025-03-18
+R000712,B000712,4,"Great experience, highly recommended.",2025-03-16
+R000714,B000714,1,"Came 2 hours late, very disappointing.",2025-03-14
+R000720,B000720,5,"Bohat acha kaam kiya, shukriya!",2025-03-15
+R000721,B000721,4,Technician was polite and quick.,2025-03-18
+R000722,B000722,4,"Excellent service, will book again.",2025-03-18
+R000723,B000723,4,"Excellent service, will book again.",2025-03-17
+R000724,B000724,5,"Bohat acha kaam kiya, shukriya!",2025-03-16
+R000726,B000726,2,"Kaam adhoora chhor diya, refund chahiye.",2025-03-17
+R000729,B000729,4,"Great experience, highly recommended.",2025-03-17
+R000731,B000731,3,Average experience.,2025-03-16
+R000735,B000735,2,Booking cancelled without informing me.,2025-03-21
+R000739,B000739,5,Technician was polite and quick.,2025-03-20
+R000740,B000740,3,Average experience.,2025-03-15
+R000745,B000745,5,Technician was polite and quick.,2025-03-21
+R000751,B000751,3,"Theek tha, aur behtar ho sakta hai.",2025-03-23
+R000753,B000753,5,"Excellent service, will book again.",2025-03-20
+R000755,B000755,2,Rude behaviour and poor quality work.,2025-03-17
+R000762,B000762,5,Technician was polite and quick.,2025-03-24
+R000765,B000765,5,Technician was polite and quick.,2025-03-20
+R000766,B000766,4,"Bohat acha kaam kiya, shukriya!",2025-03-24
+R000769,B000769,5,Technician was polite and quick.,2025-03-21
+R000773,B000773,5,"Bohat acha kaam kiya, shukriya!",2025-03-22
+R000775,B000775,4,"Excellent service, will book again.",2025-03-20
+R000781,B000781,1,"Came 2 hours late, very disappointing.",2025-03-22
+R000791,B000791,4,"Great experience, highly recommended.",2025-03-24
+R000795,B000795,5,"Great experience, highly recommended.",2025-03-25
+R000799,B000799,5,"Great experience, highly recommended.",2025-03-23
+R000801,B000801,3,Average experience.,2025-03-28
+R000803,B000803,3,Average experience.,2025-03-25
+R000805,B000805,5,"Excellent service, will book again.",2025-03-25
+R000806,B000806,5,"Bohat acha kaam kiya, shukriya!",2025-03-27
+R000808,B000808,5,"Great experience, highly recommended.",2025-03-28
+R000809,B000809,5,"Great experience, highly recommended.",2025-03-30
+R000811,B000811,4,"Bohat acha kaam kiya, shukriya!",2025-03-26
+R000813,B000813,5,"Great experience, highly recommended.",2025-03-26
+R000815,B000815,4,"Very professional, came on time.",2025-03-28
+R000818,B000818,1,Rude behaviour and poor quality work.,2025-03-26
+R000821,B000821,4,"Excellent service, will book again.",2025-03-29
+R000822,B000822,4,"Great experience, highly recommended.",2025-03-31
+R000825,B000825,4,"Bohat acha kaam kiya, shukriya!",2025-03-27
+R000826,B000826,5,"Great experience, highly recommended.",2025-03-29
+R000828,B000828,5,"Great experience, highly recommended.",2025-03-31
+R000829,B000829,5,"Bohat acha kaam kiya, shukriya!",2025-03-28
+R000830,B000830,5,Technician was polite and quick.,2025-03-27
+R000831,B000831,3,Average experience.,2025-03-31
+R000842,B000842,4,"Great experience, highly recommended.",2025-03-28
+R000845,B000845,4,Technician was polite and quick.,2025-04-01
+R000848,B000848,3,Service was okay.,2025-04-03
+R000849,B000849,1,Rude behaviour and poor quality work.,2025-04-02
+R000854,B000854,4,"Very professional, came on time.",2025-04-02
+R000856,B000856,3,Average experience.,2025-04-03
+R000859,B000859,4,"Very professional, came on time.",2025-04-02
+R000860,B000860,3,"Theek tha, aur behtar ho sakta hai.",2025-04-04
+R000863,B000863,3,"Theek tha, aur behtar ho sakta hai.",2025-04-03
+R000866,B000866,5,"Great experience, highly recommended.",2025-03-31
+R000880,B000880,4,"Great experience, highly recommended.",2025-04-03
+R000882,B000882,5,Technician was polite and quick.,2025-04-05
+R000883,B000883,1,"Came 2 hours late, very disappointing.",2025-04-02
+R000884,B000884,4,"Great experience, highly recommended.",2025-04-06
+R000902,B000902,5,"Great experience, highly recommended.",2025-04-09
+R000903,B000903,3,Service was okay.,2025-04-04
+R000910,B000910,2,Overcharged compared to the app price.,2025-04-08
+R000919,B000919,5,"Bohat acha kaam kiya, shukriya!",2025-04-09
+R000920,B000920,5,"Excellent service, will book again.",2025-04-12
+R000921,B000921,5,"Very professional, came on time.",2025-04-12
+R000923,B000923,5,"Great experience, highly recommended.",2025-04-10
+R000927,B000927,2,"Came 2 hours late, very disappointing.",2025-04-11
+R000936,B000936,2,Booking cancelled without informing me.,2025-04-13
+R000938,B000938,4,Technician was polite and quick.,2025-04-07
+R000939,B000939,5,Technician was polite and quick.,2025-04-11
+R000940,B000940,4,Technician was polite and quick.,2025-04-08
+R000949,B000949,3,"Theek tha, aur behtar ho sakta hai.",2025-04-13
+R000950,B000950,4,"Very professional, came on time.",2025-04-12
+R000952,B000952,3,"Theek tha, aur behtar ho sakta hai.",2025-04-10
+R000960,B000960,4,Technician was polite and quick.,2025-04-14
+R000961,B000961,2,"Came 2 hours late, very disappointing.",2025-04-10
+R000969,B000969,2,"Came 2 hours late, very disappointing.",2025-04-11
+R000970,B000970,5,"Great experience, highly recommended.",2025-04-13
+R000971,B000971,5,Technician was polite and quick.,2025-04-12
+R000972,B000972,5,Technician was polite and quick.,2025-04-16
+R000973,B000973,2,"Came 2 hours late, very disappointing.",2025-04-13
+R000983,B000983,2,"Came 2 hours late, very disappointing.",2025-04-18
+R000986,B000986,4,"Very professional, came on time.",2025-04-17
+R000987,B000987,4,"Bohat acha kaam kiya, shukriya!",2025-04-15
+R000988,B000988,5,"Very professional, came on time.",2025-04-13
+R000991,B000991,1,"Came 2 hours late, very disappointing.",2025-04-15
+R000998,B000998,2,Overcharged compared to the app price.,2025-04-17
+R000999,B000999,4,"Great experience, highly recommended.",2025-04-15
+R001001,B001001,3,Average experience.,2025-04-14
+R001003,B001003,4,Technician was polite and quick.,2025-04-18
+R001004,B001004,2,"Came 2 hours late, very disappointing.",2025-04-19
+R001010,B001010,5,"Excellent service, will book again.",2025-04-18
+R001013,B001013,4,"Bohat acha kaam kiya, shukriya!",2025-04-21
+R001021,B001021,1,Rude behaviour and poor quality work.,2025-04-22
+R001024,B001024,5,Technician was polite and quick.,2025-04-19
+R001039,B001039,4,Technician was polite and quick.,2025-04-20
+R001042,B001042,5,"Very professional, came on time.",2025-04-23
+R001049,B001049,2,"Kaam adhoora chhor diya, refund chahiye.",2025-04-25
+R001050,B001050,5,"Very professional, came on time.",2025-04-21
+R001051,B001051,2,"Kaam adhoora chhor diya, refund chahiye.",2025-04-20
+R001053,B001053,5,Technician was polite and quick.,2025-04-22
+R001056,B001056,4,Technician was polite and quick.,2025-04-21
+R001059,B001059,4,"Very professional, came on time.",2025-04-24
+R001063,B001063,4,"Bohat acha kaam kiya, shukriya!",2025-04-20
+R001065,B001065,5,"Great experience, highly recommended.",2025-04-23
+R001067,B001067,5,Technician was polite and quick.,2025-04-21
+R001069,B001069,1,Rude behaviour and poor quality work.,2025-04-22
+R001073,B001073,2,"Kaam adhoora chhor diya, refund chahiye.",2025-04-27
+R001075,B001075,5,"Bohat acha kaam kiya, shukriya!",2025-04-23
+R001078,B001078,5,Technician was polite and quick.,2025-04-25
+R001079,B001079,4,"Great experience, highly recommended.",2025-04-27
+R001088,B001088,4,"Very professional, came on time.",2025-04-28
+R001097,B001097,5,"Bohat acha kaam kiya, shukriya!",2025-04-23
+R001098,B001098,5,Technician was polite and quick.,2025-04-28
+R001101,B001101,5,"Great experience, highly recommended.",2025-04-24
+R001102,B001102,4,"Very professional, came on time.",2025-04-25
+R001104,B001104,4,"Very professional, came on time.",2025-04-28
+R001107,B001107,1,Overcharged compared to the app price.,2025-04-24
+R001108,B001108,2,"Came 2 hours late, very disappointing.",2025-04-29
+R001109,B001109,2,"Came 2 hours late, very disappointing.",2025-04-26
+R001117,B001117,2,"Kaam adhoora chhor diya, refund chahiye.",2025-04-30
+R001118,B001118,5,"Very professional, came on time.",2025-04-25
+R001120,B001120,3,Average experience.,2025-05-02
+R001123,B001123,5,Technician was polite and quick.,2025-04-28
+R001125,B001125,5,"Very professional, came on time.",2025-04-27
+R001127,B001127,5,"Very professional, came on time.",2025-05-01
+R001128,B001128,3,"Theek tha, aur behtar ho sakta hai.",2025-04-29
+R001129,B001129,5,"Very professional, came on time.",2025-05-01
+R001132,B001132,5,"Bohat acha kaam kiya, shukriya!",2025-05-02
+R001134,B001134,4,"Great experience, highly recommended.",2025-04-28
+R001135,B001135,5,"Excellent service, will book again.",2025-05-03
+R001136,B001136,4,"Great experience, highly recommended.",2025-04-29
+R001141,B001141,1,Rude behaviour and poor quality work.,2025-05-02
+R001145,B001145,5,"Great experience, highly recommended.",2025-04-28
+R001147,B001147,5,"Excellent service, will book again.",2025-05-03
+R001150,B001150,5,"Very professional, came on time.",2025-04-29
+R001151,B001151,5,"Great experience, highly recommended.",2025-05-03
+R001152,B001152,4,"Great experience, highly recommended.",2025-05-03
+R001155,B001155,4,"Bohat acha kaam kiya, shukriya!",2025-05-05
+R001161,B001161,3,Service was okay.,2025-05-02
+R001162,B001162,3,Average experience.,2025-04-29
+R001168,B001168,5,"Bohat acha kaam kiya, shukriya!",2025-05-04
+R001171,B001171,4,"Very professional, came on time.",2025-05-07
+R001174,B001174,5,Technician was polite and quick.,2025-05-05
+R001176,B001176,4,"Excellent service, will book again.",2025-05-01
+R001185,B001185,1,"Came 2 hours late, very disappointing.",2025-05-05
+R001188,B001188,1,Overcharged compared to the app price.,2025-05-05
+R001190,B001190,4,"Very professional, came on time.",2025-05-03
+R001193,B001193,4,"Excellent service, will book again.",2025-05-03
+R001195,B001195,3,Service was okay.,2025-05-05
+R001200,B001200,5,Technician was polite and quick.,2025-05-09
+R001203,B001203,5,"Bohat acha kaam kiya, shukriya!",2025-05-10
+R001207,B001207,2,Booking cancelled without informing me.,2025-05-08
+R001211,B001211,5,"Excellent service, will book again.",2025-05-08
+R001215,B001215,5,"Very professional, came on time.",2025-05-04
+R001228,B001228,5,"Bohat acha kaam kiya, shukriya!",2025-05-08
+R001232,B001232,5,"Great experience, highly recommended.",2025-05-10
+R001234,B001234,3,Service was okay.,2025-05-07
+R001235,B001235,5,"Bohat acha kaam kiya, shukriya!",2025-05-07
+R001236,B001236,5,"Bohat acha kaam kiya, shukriya!",2025-05-11
+R001238,B001238,5,Technician was polite and quick.,2025-05-06
+R001239,B001239,4,"Excellent service, will book again.",2025-05-08
+R001243,B001243,4,"Bohat acha kaam kiya, shukriya!",2025-05-10
+R001247,B001247,5,"Excellent service, will book again.",2025-05-11
+R001251,B001251,5,"Excellent service, will book again.",2025-05-07
+R001259,B001259,2,Rude behaviour and poor quality work.,2025-05-10
+R001261,B001261,4,"Excellent service, will book again.",2025-05-13
+R001263,B001263,5,Technician was polite and quick.,2025-05-08
+R001264,B001264,5,Technician was polite and quick.,2025-05-09
+R001266,B001266,4,"Very professional, came on time.",2025-05-13
+R001272,B001272,4,"Great experience, highly recommended.",2025-05-10
+R001273,B001273,2,Overcharged compared to the app price.,2025-05-10
+R001276,B001276,4,"Excellent service, will book again.",2025-05-11
+R001280,B001280,3,"Theek tha, aur behtar ho sakta hai.",2025-05-12
+R001285,B001285,5,"Bohat acha kaam kiya, shukriya!",2025-05-10
+R001288,B001288,4,"Bohat acha kaam kiya, shukriya!",2025-05-12
+R001289,B001289,5,"Very professional, came on time.",2025-05-12
+R001291,B001291,4,"Great experience, highly recommended.",2025-05-15
+R001294,B001294,5,"Excellent service, will book again.",2025-05-16
+R001297,B001297,2,Overcharged compared to the app price.,2025-05-14
+R001299,B001299,5,"Excellent service, will book again.",2025-05-13
+R001305,B001305,2,Booking cancelled without informing me.,2025-05-13
+R001310,B001310,5,"Excellent service, will book again.",2025-05-13
+R001311,B001311,4,"Bohat acha kaam kiya, shukriya!",2025-05-11
+R001312,B001312,4,"Excellent service, will book again.",2025-05-17
+R001318,B001318,5,Technician was polite and quick.,2025-05-16
+R001319,B001319,5,"Bohat acha kaam kiya, shukriya!",2025-05-16
+R001326,B001326,4,"Excellent service, will book again.",2025-05-12
+R001327,B001327,5,"Great experience, highly recommended.",2025-05-12
+R001328,B001328,4,Technician was polite and quick.,2025-05-15
+R001343,B001343,2,Rude behaviour and poor quality work.,2025-05-18
+R001344,B001344,2,"Kaam adhoora chhor diya, refund chahiye.",2025-05-17
+R001347,B001347,5,"Excellent service, will book again.",2025-05-14
+R001349,B001349,4,"Bohat acha kaam kiya, shukriya!",2025-05-18
+R001351,B001351,4,"Excellent service, will book again.",2025-05-18
+R001356,B001356,4,"Excellent service, will book again.",2025-05-16
+R001366,B001366,1,"Came 2 hours late, very disappointing.",2025-05-14
+R001373,B001373,4,"Great experience, highly recommended.",2025-05-18
+R001374,B001374,5,Technician was polite and quick.,2025-05-20
+R001375,B001375,4,"Very professional, came on time.",2025-05-18
+R001379,B001379,5,Technician was polite and quick.,2025-05-14
+R001383,B001383,5,"Bohat acha kaam kiya, shukriya!",2025-05-20
+R001384,B001384,3,"Theek tha, aur behtar ho sakta hai.",2025-05-18
+R001388,B001388,2,Overcharged compared to the app price.,2025-05-18
+R001392,B001392,5,"Excellent service, will book again.",2025-05-17
+R001393,B001393,4,"Bohat acha kaam kiya, shukriya!",2025-05-16
+R001394,B001394,5,"Bohat acha kaam kiya, shukriya!",2025-05-16
+R001397,B001397,1,Rude behaviour and poor quality work.,2025-05-18
+R001400,B001400,5,Technician was polite and quick.,2025-05-19
+R001403,B001403,5,"Bohat acha kaam kiya, shukriya!",2025-05-18
+R001405,B001405,4,"Excellent service, will book again.",2025-05-16
+R001408,B001408,3,"Theek tha, aur behtar ho sakta hai.",2025-05-22
+R001409,B001409,5,"Very professional, came on time.",2025-05-22
+R001410,B001410,5,"Excellent service, will book again.",2025-05-18
+R001411,B001411,4,"Very professional, came on time.",2025-05-20
+R001412,B001412,4,Technician was polite and quick.,2025-05-22
+R001415,B001415,5,"Great experience, highly recommended.",2025-05-17
+R001419,B001419,5,"Excellent service, will book again.",2025-05-23
+R001424,B001424,5,"Great experience, highly recommended.",2025-05-21
+R001425,B001425,4,"Excellent service, will book again.",2025-05-18
+R001426,B001426,5,"Excellent service, will book again.",2025-05-21
+R001434,B001434,2,Booking cancelled without informing me.,2025-05-19
+R001439,B001439,5,"Very professional, came on time.",2025-05-20
+R001442,B001442,5,Technician was polite and quick.,2025-05-23
+R001443,B001443,4,"Excellent service, will book again.",2025-05-22
+R001451,B001451,4,"Great experience, highly recommended.",2025-05-25
+R001452,B001452,5,"Bohat acha kaam kiya, shukriya!",2025-05-20
+R001455,B001455,4,"Bohat acha kaam kiya, shukriya!",2025-05-19
+R001460,B001460,4,"Very professional, came on time.",2025-05-21
+R001464,B001464,5,Technician was polite and quick.,2025-05-24
+R001466,B001466,5,"Excellent service, will book again.",2025-05-23
+R001472,B001472,3,"Theek tha, aur behtar ho sakta hai.",2025-05-27
+R001475,B001475,4,"Bohat acha kaam kiya, shukriya!",2025-05-21
+R001477,B001477,3,Service was okay.,2025-05-25
+R001480,B001480,4,"Bohat acha kaam kiya, shukriya!",2025-05-25
+R001485,B001485,2,Booking cancelled without informing me.,2025-05-26
+R001487,B001487,4,"Very professional, came on time.",2025-05-28
+R001496,B001496,4,"Bohat acha kaam kiya, shukriya!",2025-05-23
+R001502,B001502,5,"Excellent service, will book again.",2025-05-26
+R001506,B001506,5,Technician was polite and quick.,2025-05-23
+R001507,B001507,4,"Great experience, highly recommended.",2025-05-27
+R001508,B001508,5,"Bohat acha kaam kiya, shukriya!",2025-05-25
+R001514,B001514,4,"Great experience, highly recommended.",2025-05-23
+R001519,B001519,4,Technician was polite and quick.,2025-05-24
+R001520,B001520,2,"Came 2 hours late, very disappointing.",2025-05-26
+R001528,B001528,4,"Great experience, highly recommended.",2025-05-27
+R001535,B001535,5,"Very professional, came on time.",2025-05-28
+R001538,B001538,5,"Great experience, highly recommended.",2025-05-28
+R001539,B001539,5,"Very professional, came on time.",2025-05-31
+R001541,B001541,1,"Kaam adhoora chhor diya, refund chahiye.",2025-05-29
+R001545,B001545,4,Technician was polite and quick.,2025-05-26
+R001546,B001546,5,"Excellent service, will book again.",2025-05-26
+R001557,B001557,5,"Very professional, came on time.",2025-05-29
+R001558,B001558,1,Overcharged compared to the app price.,2025-06-01
+R001559,B001559,4,"Bohat acha kaam kiya, shukriya!",2025-06-01
+R001560,B001560,4,"Great experience, highly recommended.",2025-05-31
+R001564,B001564,5,Technician was polite and quick.,2025-05-28
+R001567,B001567,1,Rude behaviour and poor quality work.,2025-05-29
+R001570,B001570,5,"Bohat acha kaam kiya, shukriya!",2025-05-31
+R001572,B001572,3,"Theek tha, aur behtar ho sakta hai.",2025-05-27
+R001577,B001577,4,"Very professional, came on time.",2025-06-02
+R001578,B001578,5,"Excellent service, will book again.",2025-05-30
+R001580,B001580,2,"Kaam adhoora chhor diya, refund chahiye.",2025-05-28
+R001584,B001584,5,"Bohat acha kaam kiya, shukriya!",2025-05-28
+R001590,B001590,1,Booking cancelled without informing me.,2025-06-03
+R001593,B001593,5,"Excellent service, will book again.",2025-05-30
+R001594,B001594,3,Service was okay.,2025-06-04
+R001598,B001598,3,"Theek tha, aur behtar ho sakta hai.",2025-06-02
+R001599,B001599,5,"Great experience, highly recommended.",2025-06-02
+R001600,B001600,3,Average experience.,2025-05-30
+R001605,B001605,2,Booking cancelled without informing me.,2025-06-04
+R001608,B001608,5,"Great experience, highly recommended.",2025-06-02
+R001611,B001611,5,"Very professional, came on time.",2025-05-30
+R001617,B001617,5,"Great experience, highly recommended.",2025-06-05
+R001618,B001618,4,Technician was polite and quick.,2025-06-03
+R001623,B001623,1,"Came 2 hours late, very disappointing.",2025-05-31
+R001628,B001628,1,"Came 2 hours late, very disappointing.",2025-06-04
+R001629,B001629,4,"Great experience, highly recommended.",2025-06-04
+R001631,B001631,5,"Great experience, highly recommended.",2025-06-06
+R001636,B001636,5,"Bohat acha kaam kiya, shukriya!",2025-06-02
+R001639,B001639,2,Rude behaviour and poor quality work.,2025-06-02
+R001640,B001640,1,Booking cancelled without informing me.,2025-06-06
+R001642,B001642,4,"Bohat acha kaam kiya, shukriya!",2025-06-04
+R001644,B001644,3,Service was okay.,2025-06-03
+R001647,B001647,4,"Excellent service, will book again.",2025-06-05
+R001654,B001654,2,Overcharged compared to the app price.,2025-06-08
+R001655,B001655,1,Rude behaviour and poor quality work.,2025-06-04
+R001664,B001664,4,"Very professional, came on time.",2025-06-08
+R001666,B001666,5,"Bohat acha kaam kiya, shukriya!",2025-06-03
+R001667,B001667,1,"Kaam adhoora chhor diya, refund chahiye.",2025-06-04
+R001669,B001669,3,"Theek tha, aur behtar ho sakta hai.",2025-06-06
+R001676,B001676,4,"Bohat acha kaam kiya, shukriya!",2025-06-10
+R001683,B001683,2,Rude behaviour and poor quality work.,2025-06-06
+R001690,B001690,3,"Theek tha, aur behtar ho sakta hai.",2025-06-08
+R001692,B001692,4,"Great experience, highly recommended.",2025-06-10
+R001694,B001694,5,"Excellent service, will book again.",2025-06-07
+R001696,B001696,4,"Excellent service, will book again.",2025-06-11
+R001698,B001698,4,"Excellent service, will book again.",2025-06-05
+R001699,B001699,1,"Came 2 hours late, very disappointing.",2025-06-10
+R001701,B001701,5,"Bohat acha kaam kiya, shukriya!",2025-06-06
+R001710,B001710,5,"Bohat acha kaam kiya, shukriya!",2025-06-10
+R001714,B001714,5,Technician was polite and quick.,2025-06-09
+R001717,B001717,1,Rude behaviour and poor quality work.,2025-06-07
+R001721,B001721,4,"Great experience, highly recommended.",2025-06-12
+R001722,B001722,3,Service was okay.,2025-06-13
+R001724,B001724,5,"Excellent service, will book again.",2025-06-09
+R001725,B001725,4,"Excellent service, will book again.",2025-06-08
+R001728,B001728,5,"Very professional, came on time.",2025-06-10
+R001730,B001730,2,Overcharged compared to the app price.,2025-06-13
+R001731,B001731,5,"Excellent service, will book again.",2025-06-11
+R001733,B001733,5,"Great experience, highly recommended.",2025-06-13
+R001738,B001738,5,"Excellent service, will book again.",2025-06-13
+R001740,B001740,3,"Theek tha, aur behtar ho sakta hai.",2025-06-11
+R001745,B001745,5,"Great experience, highly recommended.",2025-06-13
+R001746,B001746,4,"Very professional, came on time.",2025-06-08
+R001747,B001747,4,Technician was polite and quick.,2025-06-09
+R001750,B001750,4,"Excellent service, will book again.",2025-06-14
+R001752,B001752,3,Average experience.,2025-06-09
+R001754,B001754,2,Overcharged compared to the app price.,2025-06-09
+R001758,B001758,3,"Theek tha, aur behtar ho sakta hai.",2025-06-11
+R001761,B001761,4,"Great experience, highly recommended.",2025-06-14
+R001762,B001762,4,"Very professional, came on time.",2025-06-15
+R001767,B001767,1,Rude behaviour and poor quality work.,2025-06-14
+R001774,B001774,5,Technician was polite and quick.,2025-06-09
+R001779,B001779,4,"Bohat acha kaam kiya, shukriya!",2025-06-12
+R001788,B001788,4,"Excellent service, will book again.",2025-06-10
+R001791,B001791,3,Average experience.,2025-06-17
+R001799,B001799,3,Service was okay.,2025-06-16
+R001800,B001800,2,"Came 2 hours late, very disappointing.",2025-06-14
+R001801,B001801,5,"Excellent service, will book again.",2025-06-12
+R001803,B001803,5,"Excellent service, will book again.",2025-06-17
+R001807,B001807,5,"Great experience, highly recommended.",2025-06-14
+R001815,B001815,4,"Great experience, highly recommended.",2025-06-16
+R001829,B001829,2,"Came 2 hours late, very disappointing.",2025-06-18
+R001831,B001831,4,"Great experience, highly recommended.",2025-06-18
+R001834,B001834,5,Technician was polite and quick.,2025-06-14
+R001835,B001835,5,Technician was polite and quick.,2025-06-17
+R001836,B001836,4,Technician was polite and quick.,2025-06-19
+R001843,B001843,5,"Great experience, highly recommended.",2025-06-19
+R001846,B001846,3,"Theek tha, aur behtar ho sakta hai.",2025-06-15
+R001848,B001848,5,"Very professional, came on time.",2025-06-16
+R001849,B001849,4,"Excellent service, will book again.",2025-06-21
+R001851,B001851,3,"Theek tha, aur behtar ho sakta hai.",2025-06-20
+R001858,B001858,5,"Very professional, came on time.",2025-06-21
+R001860,B001860,5,Technician was polite and quick.,2025-06-18
+R001861,B001861,5,"Great experience, highly recommended.",2025-06-21
+R001866,B001866,5,"Great experience, highly recommended.",2025-06-17
+R001867,B001867,4,Technician was polite and quick.,2025-06-19
+R001868,B001868,5,"Great experience, highly recommended.",2025-06-17
+R001869,B001869,4,"Excellent service, will book again.",2025-06-16
+R001871,B001871,5,"Great experience, highly recommended.",2025-06-18
+R001872,B001872,5,"Excellent service, will book again.",2025-06-22
+R001876,B001876,4,"Bohat acha kaam kiya, shukriya!",2025-06-21
+R001877,B001877,3,"Theek tha, aur behtar ho sakta hai.",2025-06-21
+R001879,B001879,1,Overcharged compared to the app price.,2025-06-20
+R001880,B001880,4,"Very professional, came on time.",2025-06-18
+R001882,B001882,2,Rude behaviour and poor quality work.,2025-06-22
+R001884,B001884,5,"Excellent service, will book again.",2025-06-21
+R001885,B001885,2,Overcharged compared to the app price.,2025-06-17
+R001892,B001892,5,"Great experience, highly recommended.",2025-06-23
+R001898,B001898,2,"Came 2 hours late, very disappointing.",2025-06-20
+R001900,B001900,2,Booking cancelled without informing me.,2025-06-22
+R001904,B001904,3,Service was okay.,2025-06-18
+R001907,B001907,3,Service was okay.,2025-06-24
+R001909,B001909,5,"Great experience, highly recommended.",2025-06-24
+R001911,B001911,4,"Very professional, came on time.",2025-06-24
+R001913,B001913,5,"Bohat acha kaam kiya, shukriya!",2025-06-18
+R001915,B001915,4,Technician was polite and quick.,2025-06-21
+R001916,B001916,3,"Theek tha, aur behtar ho sakta hai.",2025-06-23
+R001917,B001917,3,"Theek tha, aur behtar ho sakta hai.",2025-06-21
+R001918,B001918,5,"Bohat acha kaam kiya, shukriya!",2025-06-20
+R001920,B001920,5,"Excellent service, will book again.",2025-06-22
+R001923,B001923,4,"Very professional, came on time.",2025-06-21
+R001928,B001928,4,"Very professional, came on time.",2025-06-24
+R001931,B001931,4,"Very professional, came on time.",2025-06-21
+R001939,B001939,5,"Great experience, highly recommended.",2025-06-25
+R001941,B001941,4,Technician was polite and quick.,2025-06-22
+R001950,B001950,3,Average experience.,2025-06-27
+R001952,B001952,2,"Kaam adhoora chhor diya, refund chahiye.",2025-06-26
+R001959,B001959,5,Technician was polite and quick.,2025-06-23
+R001962,B001962,2,Rude behaviour and poor quality work.,2025-06-27
+R001966,B001966,3,Service was okay.,2025-06-27
+R001968,B001968,5,"Excellent service, will book again.",2025-06-26
+R001970,B001970,5,"Very professional, came on time.",2025-06-28
+R001972,B001972,1,Booking cancelled without informing me.,2025-06-28
+R001975,B001975,5,"Excellent service, will book again.",2025-06-26
+R001977,B001977,3,Average experience.,2025-06-24
+R001982,B001982,4,"Bohat acha kaam kiya, shukriya!",2025-06-24
+R001983,B001983,5,"Excellent service, will book again.",2025-06-28
+R001984,B001984,3,Service was okay.,2025-06-27
+R001985,B001985,5,"Great experience, highly recommended.",2025-06-25
+R001987,B001987,4,"Very professional, came on time.",2025-06-25
+R001992,B001992,4,"Excellent service, will book again.",2025-06-23
+R001995,B001995,3,Average experience.,2025-06-23
+R001996,B001996,5,"Very professional, came on time.",2025-06-29
+R002003,B002003,5,"Bohat acha kaam kiya, shukriya!",2025-06-28
+R002006,B002006,3,Average experience.,2025-06-29
+R002010,B002010,1,"Came 2 hours late, very disappointing.",2025-06-27
+R002011,B002011,2,"Kaam adhoora chhor diya, refund chahiye.",2025-06-29
+R002013,B002013,1,Rude behaviour and poor quality work.,2025-06-29
+R002016,B002016,3,Service was okay.,2025-06-29
+R002017,B002017,4,"Excellent service, will book again.",2025-06-28
+R002018,B002018,2,"Kaam adhoora chhor diya, refund chahiye.",2025-06-29
+R002019,B002019,4,"Bohat acha kaam kiya, shukriya!",2025-07-01
+R002021,B002021,5,"Bohat acha kaam kiya, shukriya!",2025-06-28
+R002028,B002028,1,"Came 2 hours late, very disappointing.",2025-07-02
+R002033,B002033,4,"Very professional, came on time.",2025-07-01
+R002034,B002034,4,"Very professional, came on time.",2025-06-30
+R002038,B002038,2,Overcharged compared to the app price.,2025-06-30
+R002039,B002039,5,"Great experience, highly recommended.",2025-07-03
+R002043,B002043,1,Rude behaviour and poor quality work.,2025-06-28
+R002047,B002047,5,Technician was polite and quick.,2025-07-01
+R002049,B002049,2,"Came 2 hours late, very disappointing.",2025-07-02
+R002051,B002051,5,"Bohat acha kaam kiya, shukriya!",2025-07-04
+R002052,B002052,5,"Very professional, came on time.",2025-07-01
+R002054,B002054,5,"Very professional, came on time.",2025-07-01
+R002059,B002059,1,Rude behaviour and poor quality work.,2025-07-03
+R002061,B002061,4,"Great experience, highly recommended.",2025-06-29
+R002068,B002068,3,"Theek tha, aur behtar ho sakta hai.",2025-07-05
+R002077,B002077,4,"Bohat acha kaam kiya, shukriya!",2025-07-06
+R002081,B002081,5,"Excellent service, will book again.",2025-07-05
+R002084,B002084,5,"Bohat acha kaam kiya, shukriya!",2025-06-30
+R002085,B002085,4,"Very professional, came on time.",2025-07-03
+R002088,B002088,3,Service was okay.,2025-07-02
+R002089,B002089,5,"Great experience, highly recommended.",2025-07-01
+R002092,B002092,1,Overcharged compared to the app price.,2025-06-30
+R002102,B002102,5,"Great experience, highly recommended.",2025-07-03
+R002105,B002105,4,"Great experience, highly recommended.",2025-07-02
+R002108,B002108,4,Technician was polite and quick.,2025-07-05
+R002111,B002111,1,"Kaam adhoora chhor diya, refund chahiye.",2025-07-07
+R002118,B002118,1,"Came 2 hours late, very disappointing.",2025-07-03
+R002120,B002120,2,"Came 2 hours late, very disappointing.",2025-07-06
+R002123,B002123,4,Technician was polite and quick.,2025-07-08
+R002128,B002128,1,Rude behaviour and poor quality work.,2025-07-03
+R002130,B002130,5,"Very professional, came on time.",2025-07-09
+R002135,B002135,5,"Bohat acha kaam kiya, shukriya!",2025-07-07
+R002139,B002139,2,"Kaam adhoora chhor diya, refund chahiye.",2025-07-09
+R002145,B002145,5,"Great experience, highly recommended.",2025-07-06
+R002148,B002148,5,"Bohat acha kaam kiya, shukriya!",2025-07-04
+R002152,B002152,5,"Great experience, highly recommended.",2025-07-10
+R002156,B002156,4,"Great experience, highly recommended.",2025-07-07
+R002157,B002157,3,Service was okay.,2025-07-11
+R002165,B002165,1,"Kaam adhoora chhor diya, refund chahiye.",2025-07-07
+R002169,B002169,1,Rude behaviour and poor quality work.,2025-07-10
+R002175,B002175,5,"Great experience, highly recommended.",2025-07-09
+R002176,B002176,4,"Very professional, came on time.",2025-07-12
+R002181,B002181,5,"Excellent service, will book again.",2025-07-10
+R002185,B002185,1,Overcharged compared to the app price.,2025-07-09
+R002188,B002188,4,"Great experience, highly recommended.",2025-07-09
+R002189,B002189,5,"Great experience, highly recommended.",2025-07-11
+R002196,B002196,4,"Very professional, came on time.",2025-07-10
+R002198,B002198,5,"Great experience, highly recommended.",2025-07-10
+R002199,B002199,5,"Very professional, came on time.",2025-07-11
+R002200,B002200,3,"Theek tha, aur behtar ho sakta hai.",2025-07-11
+R002205,B002205,4,"Very professional, came on time.",2025-07-14
+R002213,B002213,1,Rude behaviour and poor quality work.,2025-07-11
+R002215,B002215,4,"Excellent service, will book again.",2025-07-09
+R002224,B002224,4,Technician was polite and quick.,2025-07-13
+R002230,B002230,5,"Excellent service, will book again.",2025-07-10
+R002234,B002234,4,"Bohat acha kaam kiya, shukriya!",2025-07-14
+R002236,B002236,4,Technician was polite and quick.,2025-07-17
+R002240,B002240,4,"Very professional, came on time.",2025-07-15
+R002244,B002244,3,"Theek tha, aur behtar ho sakta hai.",2025-07-16
+R002249,B002249,5,Technician was polite and quick.,2025-07-12
+R002250,B002250,5,"Very professional, came on time.",2025-07-15
+R002251,B002251,5,Technician was polite and quick.,2025-07-12
+R002265,B002265,3,"Theek tha, aur behtar ho sakta hai.",2025-07-15
+R002269,B002269,4,"Excellent service, will book again.",2025-07-18
+R002271,B002271,1,Booking cancelled without informing me.,2025-07-15
+R002274,B002274,4,Technician was polite and quick.,2025-07-15
+R002275,B002275,5,"Excellent service, will book again.",2025-07-17
+R002277,B002277,5,Technician was polite and quick.,2025-07-16
+R002281,B002281,4,"Excellent service, will book again.",2025-07-17
+R002283,B002283,5,"Bohat acha kaam kiya, shukriya!",2025-07-16
+R002284,B002284,3,"Theek tha, aur behtar ho sakta hai.",2025-07-15
+R002286,B002286,4,Technician was polite and quick.,2025-07-14
+R002289,B002289,5,"Excellent service, will book again.",2025-07-18
+R002291,B002291,3,Service was okay.,2025-07-20
+R002293,B002293,5,"Great experience, highly recommended.",2025-07-17
+R002294,B002294,2,Booking cancelled without informing me.,2025-07-18
+R002299,B002299,5,"Very professional, came on time.",2025-07-20
+R002300,B002300,4,Technician was polite and quick.,2025-07-21
+R002301,B002301,5,"Bohat acha kaam kiya, shukriya!",2025-07-21
+R002310,B002310,2,Booking cancelled without informing me.,2025-07-15
+R002312,B002312,5,"Bohat acha kaam kiya, shukriya!",2025-07-16
+R002314,B002314,5,"Excellent service, will book again.",2025-07-16
+R002320,B002320,5,"Bohat acha kaam kiya, shukriya!",2025-07-20
+R002322,B002322,2,"Came 2 hours late, very disappointing.",2025-07-21
+R002324,B002324,2,Rude behaviour and poor quality work.,2025-07-22
+R002326,B002326,3,Service was okay.,2025-07-23
+R002329,B002329,4,"Great experience, highly recommended.",2025-07-23
+R002332,B002332,1,"Kaam adhoora chhor diya, refund chahiye.",2025-07-20
+R002336,B002336,4,Technician was polite and quick.,2025-07-17
+R002337,B002337,5,"Very professional, came on time.",2025-07-21
+R002338,B002338,2,Booking cancelled without informing me.,2025-07-18
+R002340,B002340,4,"Excellent service, will book again.",2025-07-20
+R002351,B002351,5,"Great experience, highly recommended.",2025-07-21
+R002354,B002354,5,"Excellent service, will book again.",2025-07-22
+R002357,B002357,4,"Great experience, highly recommended.",2025-07-24
+R002358,B002358,3,Average experience.,2025-07-21
+R002360,B002360,4,"Great experience, highly recommended.",2025-07-24
+R002362,B002362,1,Overcharged compared to the app price.,2025-07-23
+R002363,B002363,5,"Excellent service, will book again.",2025-07-20
+R002364,B002364,5,"Bohat acha kaam kiya, shukriya!",2025-07-21
+R002366,B002366,5,"Bohat acha kaam kiya, shukriya!",2025-07-22
+R002367,B002367,1,Overcharged compared to the app price.,2025-07-21
+R002376,B002376,5,"Excellent service, will book again.",2025-07-25
+R002378,B002378,5,Technician was polite and quick.,2025-07-22
+R002389,B002389,3,Average experience.,2025-07-27
+R002390,B002390,1,Booking cancelled without informing me.,2025-07-21
+R002393,B002393,5,"Great experience, highly recommended.",2025-07-25
+R002396,B002396,3,Service was okay.,2025-07-27
+R002399,B002399,4,"Bohat acha kaam kiya, shukriya!",2025-07-25
+R002402,B002402,1,Rude behaviour and poor quality work.,2025-07-26
+R002404,B002404,4,"Bohat acha kaam kiya, shukriya!",2025-07-27
+R002407,B002407,5,"Very professional, came on time.",2025-07-27
+R002408,B002408,4,"Excellent service, will book again.",2025-07-25
+R002415,B002415,3,Average experience.,2025-07-27
+R002419,B002419,5,Technician was polite and quick.,2025-07-23
+R002424,B002424,5,Technician was polite and quick.,2025-07-24
+R002425,B002425,3,Average experience.,2025-07-24
+R002427,B002427,4,Technician was polite and quick.,2025-07-27
+R002432,B002432,3,Average experience.,2025-07-25
+R002433,B002433,5,"Excellent service, will book again.",2025-07-30
+R002443,B002443,4,"Great experience, highly recommended.",2025-07-26
+R002452,B002452,3,Service was okay.,2025-07-31
+R002457,B002457,2,Rude behaviour and poor quality work.,2025-07-26
+R002466,B002466,5,"Bohat acha kaam kiya, shukriya!",2025-07-28
+R002469,B002469,4,"Bohat acha kaam kiya, shukriya!",2025-07-31
+R002474,B002474,5,"Great experience, highly recommended.",2025-07-27
+R002476,B002476,3,Average experience.,2025-08-01
+R002478,B002478,3,Average experience.,2025-07-29
+R002482,B002482,5,"Great experience, highly recommended.",2025-07-28
+R002484,B002484,2,Rude behaviour and poor quality work.,2025-07-28
+R002490,B002490,5,"Very professional, came on time.",2025-07-29
+R002494,B002494,2,Rude behaviour and poor quality work.,2025-07-28
+R002498,B002498,4,"Great experience, highly recommended.",2025-07-31
+R002501,B002501,2,Rude behaviour and poor quality work.,2025-07-29
+R002510,B002510,4,Technician was polite and quick.,2025-08-04
+R002514,B002514,4,"Very professional, came on time.",2025-08-04
+R002517,B002517,5,"Bohat acha kaam kiya, shukriya!",2025-07-30
+R002522,B002522,4,"Very professional, came on time.",2025-08-03
+R002523,B002523,4,"Very professional, came on time.",2025-08-04
+R002528,B002528,1,"Kaam adhoora chhor diya, refund chahiye.",2025-08-03
+R002540,B002540,4,"Very professional, came on time.",2025-08-02
+R002548,B002548,5,Technician was polite and quick.,2025-08-06
+R002550,B002550,3,Average experience.,2025-08-06
+R002552,B002552,2,Booking cancelled without informing me.,2025-08-03
+R002554,B002554,5,"Excellent service, will book again.",2025-08-06
+R002557,B002557,3,Average experience.,2025-08-05
+R002561,B002561,5,"Great experience, highly recommended.",2025-08-07
+R002563,B002563,3,Service was okay.,2025-08-04
+R002564,B002564,4,"Excellent service, will book again.",2025-08-09
+R002566,B002566,2,Booking cancelled without informing me.,2025-08-08
+R002568,B002568,4,"Very professional, came on time.",2025-08-09
+R002570,B002570,5,"Bohat acha kaam kiya, shukriya!",2025-08-09
+R002572,B002572,1,"Kaam adhoora chhor diya, refund chahiye.",2025-08-08
+R002576,B002576,5,"Bohat acha kaam kiya, shukriya!",2025-08-07
+R002581,B002581,2,Overcharged compared to the app price.,2025-08-04
+R002594,B002594,1,"Came 2 hours late, very disappointing.",2025-08-06
+R002597,B002597,4,"Great experience, highly recommended.",2025-08-10
+R002598,B002598,4,Technician was polite and quick.,2025-08-06
+R002602,B002602,4,"Great experience, highly recommended.",2025-08-04
+R002608,B002608,4,"Excellent service, will book again.",2025-08-06
+R002613,B002613,5,Technician was polite and quick.,2025-08-10
+R002617,B002617,5,"Great experience, highly recommended.",2025-08-10
+R002621,B002621,5,Technician was polite and quick.,2025-08-08
+R002624,B002624,4,"Great experience, highly recommended.",2025-08-08
+R002625,B002625,4,"Great experience, highly recommended.",2025-08-09
+R002627,B002627,3,Service was okay.,2025-08-06
+R002629,B002629,3,"Theek tha, aur behtar ho sakta hai.",2025-08-08
+R002632,B002632,2,Overcharged compared to the app price.,2025-08-08
+R002638,B002638,4,"Great experience, highly recommended.",2025-08-11
+R002640,B002640,1,"Kaam adhoora chhor diya, refund chahiye.",2025-08-12
+R002644,B002644,4,"Excellent service, will book again.",2025-08-12
+R002645,B002645,5,"Bohat acha kaam kiya, shukriya!",2025-08-11
+R002646,B002646,3,Service was okay.,2025-08-10
+R002650,B002650,3,"Theek tha, aur behtar ho sakta hai.",2025-08-10
+R002654,B002654,3,"Theek tha, aur behtar ho sakta hai.",2025-08-10
+R002655,B002655,5,"Bohat acha kaam kiya, shukriya!",2025-08-08
+R002660,B002660,5,Technician was polite and quick.,2025-08-10
+R002663,B002663,4,"Great experience, highly recommended.",2025-08-11
+R002665,B002665,4,"Bohat acha kaam kiya, shukriya!",2025-08-09
+R002673,B002673,3,Average experience.,2025-08-11
+R002684,B002684,4,"Very professional, came on time.",2025-08-13
+R002686,B002686,1,Booking cancelled without informing me.,2025-08-13
+R002687,B002687,4,"Great experience, highly recommended.",2025-08-12
+R002690,B002690,5,"Great experience, highly recommended.",2025-08-11
+R002691,B002691,5,"Great experience, highly recommended.",2025-08-13
+R002703,B002703,4,"Great experience, highly recommended.",2025-08-16
+R002704,B002704,2,"Kaam adhoora chhor diya, refund chahiye.",2025-08-11
+R002710,B002710,4,"Great experience, highly recommended.",2025-08-16
+R002715,B002715,5,"Excellent service, will book again.",2025-08-16
+R002718,B002718,1,"Came 2 hours late, very disappointing.",2025-08-17
+R002719,B002719,5,Technician was polite and quick.,2025-08-16
+R002721,B002721,4,"Excellent service, will book again.",2025-08-12
+R002723,B002723,4,Technician was polite and quick.,2025-08-18
+R002728,B002728,5,"Bohat acha kaam kiya, shukriya!",2025-08-18
+R002729,B002729,4,"Excellent service, will book again.",2025-08-16
+R002732,B002732,5,"Great experience, highly recommended.",2025-08-19
+R002734,B002734,5,"Very professional, came on time.",2025-08-17
+R002735,B002735,3,"Theek tha, aur behtar ho sakta hai.",2025-08-16
+R002736,B002736,2,"Kaam adhoora chhor diya, refund chahiye.",2025-08-13
+R002743,B002743,1,Rude behaviour and poor quality work.,2025-08-16
+R002746,B002746,4,Technician was polite and quick.,2025-08-19
+R002747,B002747,3,"Theek tha, aur behtar ho sakta hai.",2025-08-16
+R002749,B002749,4,"Great experience, highly recommended.",2025-08-16
+R002753,B002753,4,Technician was polite and quick.,2025-08-17
+R002755,B002755,5,Technician was polite and quick.,2025-08-14
+R002756,B002756,3,Average experience.,2025-08-14
+R002757,B002757,4,"Very professional, came on time.",2025-08-18
+R002758,B002758,5,"Great experience, highly recommended.",2025-08-19
+R002759,B002759,5,"Very professional, came on time.",2025-08-17
+R002769,B002769,4,"Very professional, came on time.",2025-08-21
+R002773,B002773,4,"Great experience, highly recommended.",2025-08-16
+R002782,B002782,3,"Theek tha, aur behtar ho sakta hai.",2025-08-20
+R002791,B002791,5,Technician was polite and quick.,2025-08-17
+R002799,B002799,5,"Very professional, came on time.",2025-08-20
+R002802,B002802,5,Technician was polite and quick.,2025-08-23
+R002804,B002804,4,"Great experience, highly recommended.",2025-08-17
+R002814,B002814,5,"Very professional, came on time.",2025-08-23
+R002816,B002816,5,"Great experience, highly recommended.",2025-08-24
+R002820,B002820,4,"Great experience, highly recommended.",2025-08-18
+R002821,B002821,2,"Kaam adhoora chhor diya, refund chahiye.",2025-08-19
+R002828,B002828,2,"Came 2 hours late, very disappointing.",2025-08-23
+R002835,B002835,3,Average experience.,2025-08-22
+R002841,B002841,4,"Excellent service, will book again.",2025-08-24
+R002843,B002843,2,"Kaam adhoora chhor diya, refund chahiye.",2025-08-24
+R002846,B002846,4,"Bohat acha kaam kiya, shukriya!",2025-08-24
+R002847,B002847,1,Overcharged compared to the app price.,2025-08-25
+R002848,B002848,4,"Bohat acha kaam kiya, shukriya!",2025-08-24
+R002850,B002850,2,Rude behaviour and poor quality work.,2025-08-24
+R002853,B002853,2,Overcharged compared to the app price.,2025-08-24
+R002855,B002855,4,"Very professional, came on time.",2025-08-25
+R002857,B002857,5,"Excellent service, will book again.",2025-08-27
+R002858,B002858,3,Service was okay.,2025-08-23
+R002860,B002860,1,"Came 2 hours late, very disappointing.",2025-08-27
+R002863,B002863,5,"Very professional, came on time.",2025-08-22
+R002874,B002874,4,"Excellent service, will book again.",2025-08-28
+R002880,B002880,5,"Very professional, came on time.",2025-08-28
+R002882,B002882,4,"Bohat acha kaam kiya, shukriya!",2025-08-22
+R002883,B002883,4,"Very professional, came on time.",2025-08-23
+R002884,B002884,3,Average experience.,2025-08-25
+R002885,B002885,2,"Came 2 hours late, very disappointing.",2025-08-24
+R002886,B002886,2,Overcharged compared to the app price.,2025-08-25
+R002888,B002888,5,"Very professional, came on time.",2025-08-27
+R002889,B002889,4,"Great experience, highly recommended.",2025-08-27
+R002890,B002890,3,"Theek tha, aur behtar ho sakta hai.",2025-08-24
+R002896,B002896,5,"Excellent service, will book again.",2025-08-23
+R002903,B002903,4,"Great experience, highly recommended.",2025-08-30
+R002904,B002904,5,"Very professional, came on time.",2025-08-27
+R002907,B002907,4,"Excellent service, will book again.",2025-08-25
+R002912,B002912,5,"Bohat acha kaam kiya, shukriya!",2025-08-24
+R002913,B002913,5,"Excellent service, will book again.",2025-08-24
+R002914,B002914,1,"Came 2 hours late, very disappointing.",2025-08-26
+R002918,B002918,1,"Kaam adhoora chhor diya, refund chahiye.",2025-08-27
+R002925,B002925,5,"Very professional, came on time.",2025-08-27
+R002933,B002933,4,"Excellent service, will book again.",2025-08-25
+R002937,B002937,3,Service was okay.,2025-08-28
+R002941,B002941,5,"Great experience, highly recommended.",2025-08-28
+R002942,B002942,3,"Theek tha, aur behtar ho sakta hai.",2025-08-28
+R002944,B002944,5,"Very professional, came on time.",2025-08-28
+R002948,B002948,4,"Bohat acha kaam kiya, shukriya!",2025-08-26
+R002951,B002951,5,"Bohat acha kaam kiya, shukriya!",2025-08-28
+R002955,B002955,1,"Came 2 hours late, very disappointing.",2025-08-28
+R002956,B002956,5,"Great experience, highly recommended.",2025-08-29
+R002957,B002957,5,"Very professional, came on time.",2025-09-01
+R002958,B002958,4,"Excellent service, will book again.",2025-08-31
+R002966,B002966,4,"Very professional, came on time.",2025-09-01
+R002968,B002968,5,"Bohat acha kaam kiya, shukriya!",2025-08-29
+R002969,B002969,5,Technician was polite and quick.,2025-09-01
+R002970,B002970,2,Booking cancelled without informing me.,2025-09-03
+R002977,B002977,4,Technician was polite and quick.,2025-09-01
+R002980,B002980,3,Average experience.,2025-09-02
+R002981,B002981,4,"Great experience, highly recommended.",2025-09-03
+R002982,B002982,4,"Great experience, highly recommended.",2025-08-28
+R003000,B003000,4,"Bohat acha kaam kiya, shukriya!",2025-08-31
+R003013,B003013,4,"Excellent service, will book again.",2025-09-01
+R003014,B003014,3,Service was okay.,2025-08-30
+R003015,B003015,5,"Very professional, came on time.",2025-09-05
+R003018,B003018,4,Technician was polite and quick.,2025-08-31
+R003019,B003019,1,Booking cancelled without informing me.,2025-09-02
+R003021,B003021,4,"Very professional, came on time.",2025-09-04
+R003026,B003026,5,"Great experience, highly recommended.",2025-09-02
+R003027,B003027,5,"Very professional, came on time.",2025-09-04
+R003033,B003033,4,Technician was polite and quick.,2025-09-01
+R003035,B003035,5,"Great experience, highly recommended.",2025-08-31
+R003040,B003040,3,Service was okay.,2025-09-01
+R003043,B003043,5,"Excellent service, will book again.",2025-08-31
+R003053,B003053,5,"Excellent service, will book again.",2025-09-07
+R003056,B003056,2,Rude behaviour and poor quality work.,2025-09-04
+R003060,B003060,5,"Great experience, highly recommended.",2025-09-03
+R003062,B003062,3,"Theek tha, aur behtar ho sakta hai.",2025-09-08
+R003066,B003066,5,"Great experience, highly recommended.",2025-09-05
+R003069,B003069,5,"Excellent service, will book again.",2025-09-10
+R003082,B003082,5,"Bohat acha kaam kiya, shukriya!",2025-09-09
+R003087,B003087,5,"Very professional, came on time.",2025-09-09
+R003088,B003088,5,"Great experience, highly recommended.",2025-09-08
+R003089,B003089,1,Rude behaviour and poor quality work.,2025-09-11
+R003097,B003097,2,Booking cancelled without informing me.,2025-09-08
+R003101,B003101,2,"Came 2 hours late, very disappointing.",2025-09-07
+R003102,B003102,3,"Theek tha, aur behtar ho sakta hai.",2025-09-12
+R003105,B003105,1,Booking cancelled without informing me.,2025-09-08
+R003114,B003114,5,"Great experience, highly recommended.",2025-09-11
+R003119,B003119,5,Technician was polite and quick.,2025-09-14
+R003121,B003121,4,"Great experience, highly recommended.",2025-09-11
+R003127,B003127,1,Overcharged compared to the app price.,2025-09-11
+R003138,B003138,5,Technician was polite and quick.,2025-09-17
+R003141,B003141,2,"Kaam adhoora chhor diya, refund chahiye.",2025-09-16
+R003149,B003149,4,"Very professional, came on time.",2025-09-17
+R003152,B003152,1,Rude behaviour and poor quality work.,2025-09-13
+R003154,B003154,4,"Bohat acha kaam kiya, shukriya!",2025-09-13
+R003156,B003156,5,"Very professional, came on time.",2025-09-15
+R003161,B003161,5,"Great experience, highly recommended.",2025-09-17
+R003162,B003162,2,Booking cancelled without informing me.,2025-09-20
+R003163,B003163,5,"Excellent service, will book again.",2025-09-15
+R003165,B003165,5,Technician was polite and quick.,2025-09-20
+R003166,B003166,5,"Bohat acha kaam kiya, shukriya!",2025-09-20
+R003168,B003168,5,"Very professional, came on time.",2025-09-15
+R003171,B003171,1,"Kaam adhoora chhor diya, refund chahiye.",2025-09-16
+R003175,B003175,5,"Bohat acha kaam kiya, shukriya!",2025-09-21
+R003177,B003177,5,"Excellent service, will book again.",2025-09-19
+R003181,B003181,3,"Theek tha, aur behtar ho sakta hai.",2025-09-20
+R003183,B003183,5,"Excellent service, will book again.",2025-09-16
+R003184,B003184,4,"Excellent service, will book again.",2025-09-16
+R003186,B003186,5,"Excellent service, will book again.",2025-09-20
+R003188,B003188,5,Technician was polite and quick.,2025-09-20
+R003190,B003190,4,"Very professional, came on time.",2025-09-21
+R003191,B003191,5,"Very professional, came on time.",2025-09-20
+R003198,B003198,1,Booking cancelled without informing me.,2025-09-23
+R003202,B003202,4,"Excellent service, will book again.",2025-09-18
+R003209,B003209,2,Booking cancelled without informing me.,2025-09-25
+R003217,B003217,5,"Very professional, came on time.",2025-09-20
+R003219,B003219,2,"Kaam adhoora chhor diya, refund chahiye.",2025-09-25
+R003226,B003226,4,"Great experience, highly recommended.",2025-09-23
+R003227,B003227,3,"Theek tha, aur behtar ho sakta hai.",2025-09-24
+R003235,B003235,4,"Very professional, came on time.",2025-09-21
+R003236,B003236,5,"Excellent service, will book again.",2025-09-22
+R003238,B003238,5,Technician was polite and quick.,2025-09-23
+R003239,B003239,5,"Great experience, highly recommended.",2025-09-22
+R003241,B003241,5,"Excellent service, will book again.",2025-09-27
+R003246,B003246,4,Technician was polite and quick.,2025-09-22
+R003255,B003255,2,"Came 2 hours late, very disappointing.",2025-09-25
+R003258,B003258,2,Booking cancelled without informing me.,2025-09-24
+R003262,B003262,5,"Bohat acha kaam kiya, shukriya!",2025-09-26
+R003263,B003263,5,Technician was polite and quick.,2025-09-29
+R003275,B003275,5,"Bohat acha kaam kiya, shukriya!",2025-09-27
+R003277,B003277,5,"Great experience, highly recommended.",2025-09-26
+R003282,B003282,5,"Great experience, highly recommended.",2025-09-29
+R003287,B003287,5,"Great experience, highly recommended.",2025-09-30
+R003288,B003288,3,"Theek tha, aur behtar ho sakta hai.",2025-09-26
+R003292,B003292,5,Technician was polite and quick.,2025-09-30
+R003300,B003300,5,"Very professional, came on time.",2025-09-27
+R003301,B003301,1,Rude behaviour and poor quality work.,2025-09-30
+R003302,B003302,3,Service was okay.,2025-09-30
+R003304,B003304,2,Rude behaviour and poor quality work.,2025-09-28
+R003306,B003306,5,"Very professional, came on time.",2025-09-29
+R003309,B003309,5,"Bohat acha kaam kiya, shukriya!",2025-09-29
+R003313,B003313,4,"Excellent service, will book again.",2025-10-04
+R003317,B003317,2,Rude behaviour and poor quality work.,2025-09-28
+R003321,B003321,4,"Bohat acha kaam kiya, shukriya!",2025-10-01
+R003326,B003326,4,"Great experience, highly recommended.",2025-09-29
+R003331,B003331,2,Rude behaviour and poor quality work.,2025-10-05
+R003335,B003335,5,"Great experience, highly recommended.",2025-09-30
+R003336,B003336,5,"Excellent service, will book again.",2025-10-05
+R003338,B003338,4,"Excellent service, will book again.",2025-10-01
+R003346,B003346,4,"Very professional, came on time.",2025-10-07
+R003348,B003348,5,"Bohat acha kaam kiya, shukriya!",2025-10-02
+R003350,B003350,4,Technician was polite and quick.,2025-10-08
+R003353,B003353,5,Technician was polite and quick.,2025-10-05
+R003356,B003356,4,"Excellent service, will book again.",2025-10-03
+R003357,B003357,5,"Very professional, came on time.",2025-10-04
+R003358,B003358,4,"Bohat acha kaam kiya, shukriya!",2025-10-05
+R003361,B003361,5,"Great experience, highly recommended.",2025-10-05
+R003363,B003363,3,Service was okay.,2025-10-06
+R003368,B003368,5,"Great experience, highly recommended.",2025-10-07
+R003373,B003373,5,"Very professional, came on time.",2025-10-06
+R003376,B003376,5,Technician was polite and quick.,2025-10-08
+R003378,B003378,5,"Bohat acha kaam kiya, shukriya!",2025-10-07
+R003382,B003382,5,"Great experience, highly recommended.",2025-10-07
+R003386,B003386,3,Service was okay.,2025-10-07
+R003399,B003399,5,Technician was polite and quick.,2025-10-11
+R003401,B003401,5,"Very professional, came on time.",2025-10-07
+R003404,B003404,4,"Bohat acha kaam kiya, shukriya!",2025-10-13
+R003407,B003407,5,"Great experience, highly recommended.",2025-10-13
+R003408,B003408,1,Overcharged compared to the app price.,2025-10-12
+R003410,B003410,5,"Excellent service, will book again.",2025-10-14
+R003411,B003411,3,"Theek tha, aur behtar ho sakta hai.",2025-10-08
+R003414,B003414,4,"Great experience, highly recommended.",2025-10-11
+R003419,B003419,2,Booking cancelled without informing me.,2025-10-09
+R003422,B003422,5,"Great experience, highly recommended.",2025-10-12
+R003424,B003424,5,"Great experience, highly recommended.",2025-10-12
+R003432,B003432,4,"Bohat acha kaam kiya, shukriya!",2025-10-13
+R003433,B003433,3,Average experience.,2025-10-11
+R003436,B003436,2,"Kaam adhoora chhor diya, refund chahiye.",2025-10-11
+R003442,B003442,2,Rude behaviour and poor quality work.,2025-10-13
+R003451,B003451,4,"Bohat acha kaam kiya, shukriya!",2025-10-17
+R003452,B003452,3,Average experience.,2025-10-18
+R003453,B003453,2,Rude behaviour and poor quality work.,2025-10-13
+R003455,B003455,4,"Excellent service, will book again.",2025-10-13
+R003462,B003462,5,"Bohat acha kaam kiya, shukriya!",2025-10-19
+R003468,B003468,2,Rude behaviour and poor quality work.,2025-10-15
+R003471,B003471,5,"Excellent service, will book again.",2025-10-16
+R003474,B003474,5,"Bohat acha kaam kiya, shukriya!",2025-10-18
+R003478,B003478,4,Technician was polite and quick.,2025-10-18
+R003479,B003479,4,"Great experience, highly recommended.",2025-10-18
+R003482,B003482,2,Overcharged compared to the app price.,2025-10-17
+R003489,B003489,5,"Bohat acha kaam kiya, shukriya!",2025-10-17
+R003490,B003490,5,Technician was polite and quick.,2025-10-21
+R003494,B003494,1,Booking cancelled without informing me.,2025-10-18
+R003495,B003495,2,"Came 2 hours late, very disappointing.",2025-10-22
+R003499,B003499,1,Booking cancelled without informing me.,2025-10-17
+R003507,B003507,4,Technician was polite and quick.,2025-10-22
+R003508,B003508,5,"Great experience, highly recommended.",2025-10-18
+R003514,B003514,5,"Very professional, came on time.",2025-10-22
+R003516,B003516,1,Booking cancelled without informing me.,2025-10-23
+R003518,B003518,4,"Very professional, came on time.",2025-10-24
+R003519,B003519,3,Service was okay.,2025-10-25
+R003525,B003525,1,Overcharged compared to the app price.,2025-10-21
+R003529,B003529,5,"Bohat acha kaam kiya, shukriya!",2025-10-22
+R003530,B003530,5,"Great experience, highly recommended.",2025-10-23
+R003535,B003535,4,"Excellent service, will book again.",2025-10-20
+R003537,B003537,5,Technician was polite and quick.,2025-10-23
+R003538,B003538,1,Booking cancelled without informing me.,2025-10-24
+R003541,B003541,2,Overcharged compared to the app price.,2025-10-21
+R003542,B003542,4,"Excellent service, will book again.",2025-10-28
+R003544,B003544,4,"Bohat acha kaam kiya, shukriya!",2025-10-27
+R003550,B003550,4,"Great experience, highly recommended.",2025-10-29
+R003554,B003554,4,"Excellent service, will book again.",2025-10-30
+R003558,B003558,2,Overcharged compared to the app price.,2025-10-28
+R003561,B003561,5,"Excellent service, will book again.",2025-10-31
+R003563,B003563,4,"Great experience, highly recommended.",2025-10-26
+R003566,B003566,4,Technician was polite and quick.,2025-10-27
+R003567,B003567,5,"Very professional, came on time.",2025-10-30
+R003568,B003568,5,Technician was polite and quick.,2025-10-27
+R003569,B003569,4,"Excellent service, will book again.",2025-10-30
+R003581,B003581,5,"Excellent service, will book again.",2025-10-28
+R003593,B003593,3,"Theek tha, aur behtar ho sakta hai.",2025-10-30
+R003600,B003600,5,"Bohat acha kaam kiya, shukriya!",2025-10-31
+R003601,B003601,4,"Bohat acha kaam kiya, shukriya!",2025-11-02
+R003602,B003602,2,Rude behaviour and poor quality work.,2025-10-30
+R003604,B003604,5,Technician was polite and quick.,2025-10-31
+R003605,B003605,5,"Great experience, highly recommended.",2025-11-01
+R003606,B003606,4,"Bohat acha kaam kiya, shukriya!",2025-11-04
+R003609,B003609,4,"Very professional, came on time.",2025-11-05
+R003613,B003613,1,Booking cancelled without informing me.,2025-11-02
+R003614,B003614,5,"Very professional, came on time.",2025-11-01
+R003618,B003618,4,"Bohat acha kaam kiya, shukriya!",2025-11-03
+R003619,B003619,5,"Very professional, came on time.",2025-11-02
+R003620,B003620,5,Technician was polite and quick.,2025-11-06
+R003621,B003621,2,Overcharged compared to the app price.,2025-11-02
+R003622,B003622,5,"Great experience, highly recommended.",2025-11-01
+R003626,B003626,4,"Bohat acha kaam kiya, shukriya!",2025-11-06
+R003627,B003627,5,"Bohat acha kaam kiya, shukriya!",2025-11-04
+R003628,B003628,2,"Kaam adhoora chhor diya, refund chahiye.",2025-11-01
+R003636,B003636,4,"Great experience, highly recommended.",2025-11-05
+R003652,B003652,1,"Kaam adhoora chhor diya, refund chahiye.",2025-11-03
+R003654,B003654,4,"Excellent service, will book again.",2025-11-04
+R003661,B003661,5,"Very professional, came on time.",2025-11-03
+R003664,B003664,4,"Very professional, came on time.",2025-11-05
+R003669,B003669,4,Technician was polite and quick.,2025-11-07
+R003674,B003674,5,"Very professional, came on time.",2025-11-05
+R003676,B003676,5,"Bohat acha kaam kiya, shukriya!",2025-11-08
+R003678,B003678,4,"Very professional, came on time.",2025-11-08
+R003680,B003680,4,"Excellent service, will book again.",2025-11-13
+R003683,B003683,2,Overcharged compared to the app price.,2025-11-10
+R003685,B003685,5,"Bohat acha kaam kiya, shukriya!",2025-11-09
+R003693,B003693,4,"Bohat acha kaam kiya, shukriya!",2025-11-09
+R003694,B003694,4,"Great experience, highly recommended.",2025-11-13
+R003695,B003695,3,"Theek tha, aur behtar ho sakta hai.",2025-11-10
+R003698,B003698,5,"Great experience, highly recommended.",2025-11-15
+R003699,B003699,5,Technician was polite and quick.,2025-11-09
+R003702,B003702,4,Technician was polite and quick.,2025-11-13
+R003708,B003708,3,Service was okay.,2025-11-13
+R003711,B003711,3,"Theek tha, aur behtar ho sakta hai.",2025-11-15
+R003716,B003716,5,"Excellent service, will book again.",2025-11-12
+R003717,B003717,4,Technician was polite and quick.,2025-11-12
+R003719,B003719,3,Service was okay.,2025-11-13
+R003724,B003724,2,"Kaam adhoora chhor diya, refund chahiye.",2025-11-11
+R003729,B003729,5,"Very professional, came on time.",2025-11-15
+R003730,B003730,3,"Theek tha, aur behtar ho sakta hai.",2025-11-13
+R003737,B003737,3,"Theek tha, aur behtar ho sakta hai.",2025-11-19
+R003742,B003742,1,Overcharged compared to the app price.,2025-11-19
+R003747,B003747,5,"Great experience, highly recommended.",2025-11-19
+R003748,B003748,4,"Bohat acha kaam kiya, shukriya!",2025-11-18
+R003751,B003751,5,"Excellent service, will book again.",2025-11-18
+R003755,B003755,5,"Great experience, highly recommended.",2025-11-16
+R003760,B003760,3,Average experience.,2025-11-16
+R003767,B003767,4,"Bohat acha kaam kiya, shukriya!",2025-11-23
+R003770,B003770,4,"Bohat acha kaam kiya, shukriya!",2025-11-22
+R003772,B003772,5,"Very professional, came on time.",2025-11-18
+R003775,B003775,2,"Came 2 hours late, very disappointing.",2025-11-20
+R003777,B003777,3,"Theek tha, aur behtar ho sakta hai.",2025-11-18
+R003779,B003779,3,Average experience.,2025-11-18
+R003780,B003780,5,Technician was polite and quick.,2025-11-22
+R003781,B003781,5,"Great experience, highly recommended.",2025-11-23
+R003783,B003783,5,"Very professional, came on time.",2025-11-24
+R003784,B003784,4,"Very professional, came on time.",2025-11-20
+R003785,B003785,5,"Bohat acha kaam kiya, shukriya!",2025-11-25
+R003788,B003788,5,"Bohat acha kaam kiya, shukriya!",2025-11-26
+R003791,B003791,4,"Great experience, highly recommended.",2025-11-21
+R003792,B003792,1,Booking cancelled without informing me.,2025-11-22
+R003798,B003798,3,Average experience.,2025-11-24
+R003803,B003803,5,"Bohat acha kaam kiya, shukriya!",2025-11-27
+R003808,B003808,4,"Bohat acha kaam kiya, shukriya!",2025-11-28
+R003811,B003811,4,Technician was polite and quick.,2025-11-26
+R003821,B003821,5,"Great experience, highly recommended.",2025-11-28
+R003822,B003822,4,"Great experience, highly recommended.",2025-11-25
+R003824,B003824,5,Technician was polite and quick.,2025-11-27
+R003828,B003828,4,"Very professional, came on time.",2025-11-27
+R003829,B003829,4,Technician was polite and quick.,2025-11-27
+R003830,B003830,4,"Very professional, came on time.",2025-11-30
+R003832,B003832,4,"Bohat acha kaam kiya, shukriya!",2025-11-25
+R003833,B003833,5,"Great experience, highly recommended.",2025-11-24
+R003838,B003838,4,Technician was polite and quick.,2025-11-25
+R003841,B003841,2,Rude behaviour and poor quality work.,2025-11-25
+R003848,B003848,5,"Excellent service, will book again.",2025-11-27
+R003849,B003849,1,Rude behaviour and poor quality work.,2025-12-01
+R003850,B003850,1,Rude behaviour and poor quality work.,2025-12-01
+R003851,B003851,3,"Theek tha, aur behtar ho sakta hai.",2025-12-01
+R003855,B003855,3,Service was okay.,2025-12-03
+R003862,B003862,3,Service was okay.,2025-12-01
+R003872,B003872,5,"Very professional, came on time.",2025-12-04
+R003874,B003874,5,Technician was polite and quick.,2025-11-29
+R003881,B003881,4,"Great experience, highly recommended.",2025-12-02
+R003891,B003891,1,"Came 2 hours late, very disappointing.",2025-11-30
+R003894,B003894,5,"Great experience, highly recommended.",2025-12-06
+R003895,B003895,3,Average experience.,2025-12-05
+R003900,B003900,5,Technician was polite and quick.,2025-12-01
+R003908,B003908,4,"Great experience, highly recommended.",2025-12-07
+R003910,B003910,5,Technician was polite and quick.,2025-12-02
+R003913,B003913,5,"Great experience, highly recommended.",2025-12-04
+R003918,B003918,5,Technician was polite and quick.,2025-12-06
+R003922,B003922,1,"Came 2 hours late, very disappointing.",2025-12-05
+R003924,B003924,4,"Bohat acha kaam kiya, shukriya!",2025-12-02
+R003932,B003932,5,"Excellent service, will book again.",2025-12-08
+R003937,B003937,5,"Bohat acha kaam kiya, shukriya!",2025-12-09
+R003943,B003943,1,"Came 2 hours late, very disappointing.",2025-12-07
+R003946,B003946,4,"Bohat acha kaam kiya, shukriya!",2025-12-08
+R003947,B003947,5,Technician was polite and quick.,2025-12-12
+R003948,B003948,3,"Theek tha, aur behtar ho sakta hai.",2025-12-08
+R003949,B003949,1,Rude behaviour and poor quality work.,2025-12-12
+R003954,B003954,5,"Excellent service, will book again.",2025-12-11
+R003959,B003959,3,Average experience.,2025-12-10
+R003966,B003966,3,Average experience.,2025-12-12
+R003968,B003968,5,"Great experience, highly recommended.",2025-12-08
+R003970,B003970,4,Technician was polite and quick.,2025-12-14
+R003984,B003984,3,Average experience.,2025-12-09
+R003986,B003986,2,Booking cancelled without informing me.,2025-12-13
+R003990,B003990,5,"Excellent service, will book again.",2025-12-13
+R003991,B003991,5,"Great experience, highly recommended.",2025-12-15
+R003995,B003995,1,Overcharged compared to the app price.,2025-12-14
+R003996,B003996,4,"Excellent service, will book again.",2025-12-15
+R004000,B004000,4,"Bohat acha kaam kiya, shukriya!",2025-12-15
+R004001,B004001,5,"Bohat acha kaam kiya, shukriya!",2025-12-11
+R004002,B004002,4,"Excellent service, will book again.",2025-12-11
+R004008,B004008,5,"Bohat acha kaam kiya, shukriya!",2025-12-15
+R004009,B004009,1,Rude behaviour and poor quality work.,2025-12-17
+R004013,B004013,4,"Excellent service, will book again.",2025-12-18
+R004014,B004014,3,Average experience.,2025-12-16
+R004015,B004015,4,"Bohat acha kaam kiya, shukriya!",2025-12-18
+R004018,B004018,1,Booking cancelled without informing me.,2025-12-16
+R004020,B004020,1,Overcharged compared to the app price.,2025-12-19
+R004022,B004022,4,"Excellent service, will book again.",2025-12-19
+R004026,B004026,4,"Very professional, came on time.",2025-12-17
+R004027,B004027,3,Average experience.,2025-12-15
+R004030,B004030,1,Overcharged compared to the app price.,2025-12-19
+R004033,B004033,4,"Excellent service, will book again.",2025-12-17
+R004035,B004035,4,Technician was polite and quick.,2025-12-15
+R004039,B004039,4,"Very professional, came on time.",2025-12-19
+R004041,B004041,5,"Very professional, came on time.",2025-12-16
+R004048,B004048,5,"Bohat acha kaam kiya, shukriya!",2025-12-18
+R004052,B004052,1,Booking cancelled without informing me.,2025-12-20
+R004063,B004063,5,"Very professional, came on time.",2025-12-19
+R004066,B004066,5,Technician was polite and quick.,2025-12-22
+R004075,B004075,4,Technician was polite and quick.,2025-12-19
+R004076,B004076,5,"Great experience, highly recommended.",2025-12-22
+R004083,B004083,5,"Excellent service, will book again.",2025-12-25
+R004093,B004093,5,"Great experience, highly recommended.",2025-12-22
+R004094,B004094,1,"Came 2 hours late, very disappointing.",2025-12-23
+R004095,B004095,5,Technician was polite and quick.,2025-12-25
+R004099,B004099,4,"Very professional, came on time.",2025-12-22
+R004111,B004111,3,"Theek tha, aur behtar ho sakta hai.",2025-12-26
+R004113,B004113,4,"Very professional, came on time.",2025-12-25
+R004115,B004115,5,"Very professional, came on time.",2025-12-27
+R004116,B004116,2,Overcharged compared to the app price.,2025-12-23
+R004123,B004123,2,"Kaam adhoora chhor diya, refund chahiye.",2025-12-26
+R004139,B004139,5,"Excellent service, will book again.",2026-01-01
+R004144,B004144,4,"Great experience, highly recommended.",2025-12-30
+R004149,B004149,2,Rude behaviour and poor quality work.,2025-12-30
+R004150,B004150,2,"Came 2 hours late, very disappointing.",2025-12-31
+R004151,B004151,5,"Bohat acha kaam kiya, shukriya!",2025-12-29
+R004154,B004154,4,"Excellent service, will book again.",2025-12-31
+R004156,B004156,5,"Excellent service, will book again.",2025-12-28
+R004159,B004159,4,"Bohat acha kaam kiya, shukriya!",2025-12-30
+R004169,B004169,3,Service was okay.,2025-12-30
+R004171,B004171,1,"Kaam adhoora chhor diya, refund chahiye.",2025-12-29
+R004177,B004177,4,Technician was polite and quick.,2025-12-31
+R004187,B004187,4,"Bohat acha kaam kiya, shukriya!",2026-01-05
+R004191,B004191,5,"Bohat acha kaam kiya, shukriya!",2026-01-04
+R004192,B004192,5,"Very professional, came on time.",2026-01-06
+R004193,B004193,2,Booking cancelled without informing me.,2026-01-04
+R004194,B004194,5,Technician was polite and quick.,2026-01-06
+R004198,B004198,2,Booking cancelled without informing me.,2026-01-07
+R004206,B004206,2,Booking cancelled without informing me.,2026-01-08
+R004207,B004207,4,Technician was polite and quick.,2026-01-02
+R004209,B004209,5,"Excellent service, will book again.",2026-01-04
+R004213,B004213,4,"Bohat acha kaam kiya, shukriya!",2026-01-07
+R004214,B004214,4,"Excellent service, will book again.",2026-01-09
+R004216,B004216,5,"Great experience, highly recommended.",2026-01-05
+R004217,B004217,5,"Bohat acha kaam kiya, shukriya!",2026-01-09
+R004225,B004225,5,"Very professional, came on time.",2026-01-08
+R004238,B004238,4,"Great experience, highly recommended.",2026-01-08
+R004248,B004248,5,Technician was polite and quick.,2026-01-11
+R004249,B004249,3,Service was okay.,2026-01-07
+R004253,B004253,4,"Bohat acha kaam kiya, shukriya!",2026-01-07
+R004259,B004259,5,"Bohat acha kaam kiya, shukriya!",2026-01-10
+R004264,B004264,2,Rude behaviour and poor quality work.,2026-01-13
+R004267,B004267,4,"Great experience, highly recommended.",2026-01-11
+R004270,B004270,5,"Bohat acha kaam kiya, shukriya!",2026-01-12
+R004272,B004272,2,Overcharged compared to the app price.,2026-01-12
+R004273,B004273,1,Booking cancelled without informing me.,2026-01-13
+R004277,B004277,5,"Great experience, highly recommended.",2026-01-13
+R004293,B004293,4,"Great experience, highly recommended.",2026-01-11
+R004294,B004294,4,"Excellent service, will book again.",2026-01-13
+R004295,B004295,3,Average experience.,2026-01-13
+R004297,B004297,5,"Excellent service, will book again.",2026-01-17
+R004305,B004305,5,"Bohat acha kaam kiya, shukriya!",2026-01-18
+R004307,B004307,4,"Excellent service, will book again.",2026-01-14
+R004312,B004312,3,Service was okay.,2026-01-15
+R004314,B004314,5,"Excellent service, will book again.",2026-01-13
+R004316,B004316,4,Technician was polite and quick.,2026-01-14
+R004318,B004318,4,"Bohat acha kaam kiya, shukriya!",2026-01-19
+R004319,B004319,5,"Bohat acha kaam kiya, shukriya!",2026-01-15
+R004321,B004321,4,Technician was polite and quick.,2026-01-19
+R004323,B004323,3,"Theek tha, aur behtar ho sakta hai.",2026-01-16
+R004330,B004330,2,Overcharged compared to the app price.,2026-01-15
+R004332,B004332,5,Technician was polite and quick.,2026-01-18
+R004334,B004334,3,Average experience.,2026-01-15
+R004335,B004335,5,Technician was polite and quick.,2026-01-18
+R004337,B004337,4,"Bohat acha kaam kiya, shukriya!",2026-01-19
+R004338,B004338,5,Technician was polite and quick.,2026-01-15
+R004341,B004341,3,Average experience.,2026-01-16
+R004347,B004347,5,"Excellent service, will book again.",2026-01-19
+R004348,B004348,3,"Theek tha, aur behtar ho sakta hai.",2026-01-18
+R004357,B004357,3,Average experience.,2026-01-21
+R004359,B004359,5,"Great experience, highly recommended.",2026-01-24
+R004375,B004375,5,"Bohat acha kaam kiya, shukriya!",2026-01-25
+R004377,B004377,5,"Bohat acha kaam kiya, shukriya!",2026-01-22
+R004378,B004378,4,"Very professional, came on time.",2026-01-20
+R004383,B004383,3,Average experience.,2026-01-21
+R004387,B004387,5,"Excellent service, will book again.",2026-01-25
+R004388,B004388,3,Average experience.,2026-01-23
+R004393,B004393,1,"Came 2 hours late, very disappointing.",2026-01-25
+R004396,B004396,5,"Excellent service, will book again.",2026-01-27
+R004398,B004398,3,Service was okay.,2026-01-24
+R004402,B004402,4,"Bohat acha kaam kiya, shukriya!",2026-01-23
+R004414,B004414,5,"Great experience, highly recommended.",2026-01-27
+R004418,B004418,4,"Bohat acha kaam kiya, shukriya!",2026-01-25
+R004419,B004419,3,Service was okay.,2026-01-28
+R004420,B004420,1,"Came 2 hours late, very disappointing.",2026-01-27
+R004433,B004433,5,"Very professional, came on time.",2026-01-28
+R004438,B004438,5,"Bohat acha kaam kiya, shukriya!",2026-01-27
+R004449,B004449,5,"Very professional, came on time.",2026-01-28
+R004452,B004452,5,"Bohat acha kaam kiya, shukriya!",2026-01-29
+R004453,B004453,5,"Bohat acha kaam kiya, shukriya!",2026-02-01
+R004459,B004459,4,"Bohat acha kaam kiya, shukriya!",2026-02-01
+R004461,B004461,5,"Bohat acha kaam kiya, shukriya!",2026-01-29
+R004466,B004466,5,"Bohat acha kaam kiya, shukriya!",2026-02-02
+R004474,B004474,4,"Great experience, highly recommended.",2026-01-31
+R004476,B004476,3,"Theek tha, aur behtar ho sakta hai.",2026-02-01
+R004479,B004479,4,"Great experience, highly recommended.",2026-01-31
+R004481,B004481,4,"Great experience, highly recommended.",2026-02-06
+R004484,B004484,4,"Bohat acha kaam kiya, shukriya!",2026-02-04
+R004485,B004485,4,Technician was polite and quick.,2026-02-01
+R004489,B004489,4,"Bohat acha kaam kiya, shukriya!",2026-02-01
+R004495,B004495,2,Rude behaviour and poor quality work.,2026-02-02
+R004496,B004496,4,Technician was polite and quick.,2026-02-07
+R004498,B004498,5,"Great experience, highly recommended.",2026-02-03
+R004501,B004501,1,"Kaam adhoora chhor diya, refund chahiye.",2026-02-02
+R004507,B004507,4,"Bohat acha kaam kiya, shukriya!",2026-02-08
+R004511,B004511,5,"Great experience, highly recommended.",2026-02-06
+R004512,B004512,2,Rude behaviour and poor quality work.,2026-02-08
+R004520,B004520,5,"Bohat acha kaam kiya, shukriya!",2026-02-05
+R004528,B004528,5,"Great experience, highly recommended.",2026-02-07
+R004529,B004529,4,"Excellent service, will book again.",2026-02-06
+R004533,B004533,4,"Bohat acha kaam kiya, shukriya!",2026-02-08
+R004535,B004535,5,Technician was polite and quick.,2026-02-10
+R004538,B004538,5,"Great experience, highly recommended.",2026-02-06
+R004540,B004540,1,"Kaam adhoora chhor diya, refund chahiye.",2026-02-13
+R004547,B004547,4,"Great experience, highly recommended.",2026-02-13
+R004548,B004548,2,"Came 2 hours late, very disappointing.",2026-02-10
+R004549,B004549,4,"Bohat acha kaam kiya, shukriya!",2026-02-08
+R004552,B004552,1,"Kaam adhoora chhor diya, refund chahiye.",2026-02-09
+R004556,B004556,5,"Very professional, came on time.",2026-02-09
+R004559,B004559,1,Overcharged compared to the app price.,2026-02-12
+R004560,B004560,5,"Very professional, came on time.",2026-02-11
+R004561,B004561,5,"Very professional, came on time.",2026-02-08
+R004562,B004562,3,Average experience.,2026-02-12
+R004569,B004569,4,"Bohat acha kaam kiya, shukriya!",2026-02-11
+R004571,B004571,4,"Great experience, highly recommended.",2026-02-10
+R004573,B004573,5,"Great experience, highly recommended.",2026-02-09
+R004575,B004575,4,Technician was polite and quick.,2026-02-15
+R004576,B004576,3,Service was okay.,2026-02-13
+R004579,B004579,4,"Bohat acha kaam kiya, shukriya!",2026-02-12
+R004581,B004581,5,"Excellent service, will book again.",2026-02-17
+R004582,B004582,1,"Kaam adhoora chhor diya, refund chahiye.",2026-02-11
+R004585,B004585,2,Rude behaviour and poor quality work.,2026-02-13
+R004586,B004586,4,"Very professional, came on time.",2026-02-16
+R004588,B004588,5,"Very professional, came on time.",2026-02-11
+R004589,B004589,5,"Great experience, highly recommended.",2026-02-13
+R004599,B004599,2,Booking cancelled without informing me.,2026-02-14
+R004605,B004605,5,"Very professional, came on time.",2026-02-14
+R004608,B004608,5,"Great experience, highly recommended.",2026-02-14
+R004614,B004614,2,Rude behaviour and poor quality work.,2026-02-16
+R004616,B004616,5,"Excellent service, will book again.",2026-02-17
+R004617,B004617,4,"Very professional, came on time.",2026-02-15
+R004620,B004620,3,Average experience.,2026-02-21
+R004624,B004624,5,"Very professional, came on time.",2026-02-15
+R004633,B004633,4,"Great experience, highly recommended.",2026-02-19
+R004636,B004636,4,"Bohat acha kaam kiya, shukriya!",2026-02-17
+R004638,B004638,1,"Came 2 hours late, very disappointing.",2026-02-22
+R004641,B004641,1,Rude behaviour and poor quality work.,2026-02-23
+R004643,B004643,4,"Bohat acha kaam kiya, shukriya!",2026-02-21
+R004644,B004644,5,Technician was polite and quick.,2026-02-20
+R004654,B004654,3,Average experience.,2026-02-24
+R004656,B004656,4,"Great experience, highly recommended.",2026-02-21
+R004669,B004669,4,"Very professional, came on time.",2026-02-20
+R004671,B004671,5,"Excellent service, will book again.",2026-02-26
+R004674,B004674,3,Service was okay.,2026-02-24
+R004676,B004676,4,Technician was polite and quick.,2026-02-21
+R004677,B004677,3,"Theek tha, aur behtar ho sakta hai.",2026-02-27
+R004685,B004685,2,Rude behaviour and poor quality work.,2026-02-27
+R004690,B004690,4,"Excellent service, will book again.",2026-02-26
+R004695,B004695,5,Technician was polite and quick.,2026-02-24
+R004702,B004702,3,Service was okay.,2026-02-26
+R004708,B004708,3,Service was okay.,2026-02-24
+R004718,B004718,5,Technician was polite and quick.,2026-02-25
+R004720,B004720,4,"Bohat acha kaam kiya, shukriya!",2026-02-25
+R004722,B004722,5,"Excellent service, will book again.",2026-02-27
+R004726,B004726,4,"Great experience, highly recommended.",2026-03-03
+R004727,B004727,5,"Very professional, came on time.",2026-02-26
+R004728,B004728,4,"Great experience, highly recommended.",2026-02-25
+R004730,B004730,2,Rude behaviour and poor quality work.,2026-02-25
+R004731,B004731,1,"Kaam adhoora chhor diya, refund chahiye.",2026-03-03
+R004733,B004733,5,"Bohat acha kaam kiya, shukriya!",2026-03-03
+R004735,B004735,4,Technician was polite and quick.,2026-02-28
+R004739,B004739,5,"Bohat acha kaam kiya, shukriya!",2026-03-05
+R004741,B004741,5,"Very professional, came on time.",2026-03-05
+R004742,B004742,3,"Theek tha, aur behtar ho sakta hai.",2026-03-03
+R004743,B004743,4,"Bohat acha kaam kiya, shukriya!",2026-02-27
+R004745,B004745,5,"Very professional, came on time.",2026-03-02
+R004749,B004749,4,"Great experience, highly recommended.",2026-03-01
+R004753,B004753,4,"Very professional, came on time.",2026-03-05
+R004754,B004754,5,"Bohat acha kaam kiya, shukriya!",2026-03-02
+R004761,B004761,3,"Theek tha, aur behtar ho sakta hai.",2026-03-05
+R004766,B004766,4,"Great experience, highly recommended.",2026-03-03
+R004767,B004767,2,"Came 2 hours late, very disappointing.",2026-03-06
+R004769,B004769,5,"Excellent service, will book again.",2026-03-04
+R004770,B004770,5,"Excellent service, will book again.",2026-03-01
+R004775,B004775,5,Technician was polite and quick.,2026-03-03
+R004776,B004776,3,Service was okay.,2026-03-03
+R004777,B004777,5,"Great experience, highly recommended.",2026-03-02
+R004785,B004785,3,Service was okay.,2026-03-02
+R004789,B004789,4,"Very professional, came on time.",2026-03-06
+R004790,B004790,5,"Great experience, highly recommended.",2026-03-04
+R004794,B004794,2,"Came 2 hours late, very disappointing.",2026-03-06
+R004795,B004795,2,"Kaam adhoora chhor diya, refund chahiye.",2026-03-07
+R004799,B004799,4,"Great experience, highly recommended.",2026-03-11
+R004800,B004800,4,"Great experience, highly recommended.",2026-03-07
+R004804,B004804,2,"Kaam adhoora chhor diya, refund chahiye.",2026-03-12
+R004807,B004807,5,"Bohat acha kaam kiya, shukriya!",2026-03-10
+R004812,B004812,5,"Very professional, came on time.",2026-03-12
+R004813,B004813,4,Technician was polite and quick.,2026-03-07
+R004814,B004814,4,"Excellent service, will book again.",2026-03-12
+R004817,B004817,4,"Bohat acha kaam kiya, shukriya!",2026-03-12
+R004818,B004818,5,"Very professional, came on time.",2026-03-13
+R004826,B004826,5,"Excellent service, will book again.",2026-03-09
+R004827,B004827,5,"Bohat acha kaam kiya, shukriya!",2026-03-11
+R004834,B004834,2,"Kaam adhoora chhor diya, refund chahiye.",2026-03-08
+R004835,B004835,3,"Theek tha, aur behtar ho sakta hai.",2026-03-10
+R004837,B004837,4,"Bohat acha kaam kiya, shukriya!",2026-03-13
+R004838,B004838,3,Service was okay.,2026-03-09
+R004839,B004839,4,"Excellent service, will book again.",2026-03-08
+R004846,B004846,5,"Bohat acha kaam kiya, shukriya!",2026-03-09
+R004848,B004848,1,"Came 2 hours late, very disappointing.",2026-03-13
+R004855,B004855,3,Average experience.,2026-03-15
+R004863,B004863,2,Overcharged compared to the app price.,2026-03-14
+R004867,B004867,4,Technician was polite and quick.,2026-03-17
+R004872,B004872,5,"Very professional, came on time.",2026-03-13
+R004873,B004873,3,"Theek tha, aur behtar ho sakta hai.",2026-03-13
+R004876,B004876,5,"Very professional, came on time.",2026-03-13
+R004877,B004877,5,"Bohat acha kaam kiya, shukriya!",2026-03-14
+R004881,B004881,5,"Very professional, came on time.",2026-03-17
+R004883,B004883,2,Overcharged compared to the app price.,2026-03-18
+R004885,B004885,3,Average experience.,2026-03-13
+R004890,B004890,1,Booking cancelled without informing me.,2026-03-16
+R004897,B004897,2,"Came 2 hours late, very disappointing.",2026-03-17
+R004900,B004900,4,"Bohat acha kaam kiya, shukriya!",2026-03-19
+R004906,B004906,4,"Excellent service, will book again.",2026-03-17
+R004909,B004909,5,"Great experience, highly recommended.",2026-03-19
+R004911,B004911,5,"Bohat acha kaam kiya, shukriya!",2026-03-21
+R004912,B004912,3,Service was okay.,2026-03-18
+R004917,B004917,4,Technician was polite and quick.,2026-03-18
+R004918,B004918,4,"Bohat acha kaam kiya, shukriya!",2026-03-21
+R004919,B004919,4,"Excellent service, will book again.",2026-03-16
+R004922,B004922,5,"Great experience, highly recommended.",2026-03-19
+R004933,B004933,5,"Great experience, highly recommended.",2026-03-18
+R004936,B004936,3,Average experience.,2026-03-24
+R004937,B004937,4,"Excellent service, will book again.",2026-03-22
+R004940,B004940,2,Booking cancelled without informing me.,2026-03-19
+R004943,B004943,4,"Excellent service, will book again.",2026-03-22
+R004950,B004950,1,Overcharged compared to the app price.,2026-03-21
+R004958,B004958,2,Overcharged compared to the app price.,2026-03-21
+R004965,B004965,2,Rude behaviour and poor quality work.,2026-03-24
+R004971,B004971,4,"Excellent service, will book again.",2026-03-25
+R004975,B004975,5,"Very professional, came on time.",2026-03-28
+R004976,B004976,4,"Excellent service, will book again.",2026-03-26
+R004977,B004977,1,Overcharged compared to the app price.,2026-03-23
+R004978,B004978,4,"Great experience, highly recommended.",2026-03-22
+R004980,B004980,5,"Excellent service, will book again.",2026-03-27
+R004982,B004982,5,"Great experience, highly recommended.",2026-03-27
+R004986,B004986,1,"Kaam adhoora chhor diya, refund chahiye.",2026-03-24
+R004987,B004987,5,"Excellent service, will book again.",2026-03-24
+R004991,B004991,3,"Theek tha, aur behtar ho sakta hai.",2026-03-25
+R004993,B004993,5,"Bohat acha kaam kiya, shukriya!",2026-03-26
+R004995,B004995,5,"Bohat acha kaam kiya, shukriya!",2026-03-28
+R004997,B004997,3,"Theek tha, aur behtar ho sakta hai.",2026-03-24
+R005001,B005001,5,"Bohat acha kaam kiya, shukriya!",2026-03-25
+R005008,B005008,4,"Excellent service, will book again.",2026-03-25
+R005013,B005013,5,"Great experience, highly recommended.",2026-03-31
+R005017,B005017,5,"Very professional, came on time.",2026-03-28
+R005024,B005024,5,"Very professional, came on time.",2026-04-01
+R005025,B005025,3,Service was okay.,2026-03-27
+R005028,B005028,4,"Bohat acha kaam kiya, shukriya!",2026-03-30
+R005031,B005031,5,"Bohat acha kaam kiya, shukriya!",2026-03-31
+R005032,B005032,3,Average experience.,2026-03-29
+R005033,B005033,4,"Bohat acha kaam kiya, shukriya!",2026-04-02
+R005037,B005037,5,"Great experience, highly recommended.",2026-04-03
+R005041,B005041,5,Technician was polite and quick.,2026-04-03
+R005043,B005043,3,"Theek tha, aur behtar ho sakta hai.",2026-04-03
+R005046,B005046,4,"Great experience, highly recommended.",2026-04-01
+R005047,B005047,4,Technician was polite and quick.,2026-04-03
+R005050,B005050,5,"Bohat acha kaam kiya, shukriya!",2026-04-04
+R005051,B005051,5,"Bohat acha kaam kiya, shukriya!",2026-04-05
+R005053,B005053,5,"Great experience, highly recommended.",2026-04-05
+R005060,B005060,5,"Great experience, highly recommended.",2026-04-05
+R005062,B005062,5,"Great experience, highly recommended.",2026-04-02
+R005064,B005064,5,"Very professional, came on time.",2026-04-02
+R005073,B005073,5,"Excellent service, will book again.",2026-04-05
+R005076,B005076,4,Technician was polite and quick.,2026-04-06
+R005080,B005080,4,Technician was polite and quick.,2026-04-09
+R005084,B005084,4,"Great experience, highly recommended.",2026-04-08
+R005085,B005085,2,"Kaam adhoora chhor diya, refund chahiye.",2026-04-05
+R005090,B005090,1,Rude behaviour and poor quality work.,2026-04-09
+R005094,B005094,3,Service was okay.,2026-04-11
+R005101,B005101,4,"Great experience, highly recommended.",2026-04-05
+R005102,B005102,5,"Great experience, highly recommended.",2026-04-08
+R005106,B005106,5,"Bohat acha kaam kiya, shukriya!",2026-04-08
+R005114,B005114,5,"Bohat acha kaam kiya, shukriya!",2026-04-12
+R005118,B005118,4,"Bohat acha kaam kiya, shukriya!",2026-04-09
+R005121,B005121,1,"Came 2 hours late, very disappointing.",2026-04-11
+R005122,B005122,4,"Excellent service, will book again.",2026-04-12
+R005124,B005124,5,"Bohat acha kaam kiya, shukriya!",2026-04-10
+R005131,B005131,5,"Bohat acha kaam kiya, shukriya!",2026-04-13
+R005134,B005134,4,"Very professional, came on time.",2026-04-14
+R005138,B005138,4,"Excellent service, will book again.",2026-04-14
+R005143,B005143,3,"Theek tha, aur behtar ho sakta hai.",2026-04-13
+R005145,B005145,4,"Bohat acha kaam kiya, shukriya!",2026-04-12
+R005149,B005149,5,"Excellent service, will book again.",2026-04-16
+R005150,B005150,5,"Excellent service, will book again.",2026-04-16
+R005152,B005152,4,Technician was polite and quick.,2026-04-17
+R005155,B005155,4,"Very professional, came on time.",2026-04-15
+R005156,B005156,2,"Kaam adhoora chhor diya, refund chahiye.",2026-04-13
+R005159,B005159,2,Rude behaviour and poor quality work.,2026-04-13
+R005161,B005161,5,"Great experience, highly recommended.",2026-04-19
+R005171,B005171,2,Rude behaviour and poor quality work.,2026-04-14
+R005173,B005173,5,"Excellent service, will book again.",2026-04-18
+R005175,B005175,3,Average experience.,2026-04-19
+R005176,B005176,1,"Kaam adhoora chhor diya, refund chahiye.",2026-04-19
+R005179,B005179,3,"Theek tha, aur behtar ho sakta hai.",2026-04-17
+R005184,B005184,2,"Kaam adhoora chhor diya, refund chahiye.",2026-04-20
+R005192,B005192,3,Average experience.,2026-04-16
+R005198,B005198,4,"Great experience, highly recommended.",2026-04-20
+R005200,B005200,3,Service was okay.,2026-04-20
+R005201,B005201,5,"Excellent service, will book again.",2026-04-17
+R005203,B005203,5,"Very professional, came on time.",2026-04-18
+R005207,B005207,5,"Excellent service, will book again.",2026-04-19
+R005209,B005209,4,"Excellent service, will book again.",2026-04-22
+R005214,B005214,1,Rude behaviour and poor quality work.,2026-04-22
+R005222,B005222,2,"Came 2 hours late, very disappointing.",2026-04-20
+R005223,B005223,4,"Very professional, came on time.",2026-04-22
+R005225,B005225,4,Technician was polite and quick.,2026-04-22
+R005226,B005226,4,Technician was polite and quick.,2026-04-23
+R005227,B005227,4,"Great experience, highly recommended.",2026-04-20
+R005230,B005230,1,Booking cancelled without informing me.,2026-04-25
+R005241,B005241,4,Technician was polite and quick.,2026-04-24
+R005258,B005258,5,Technician was polite and quick.,2026-04-26
+R005263,B005263,1,Overcharged compared to the app price.,2026-04-29
+R005273,B005273,2,Overcharged compared to the app price.,2026-04-25
+R005277,B005277,5,"Very professional, came on time.",2026-04-28
+R005278,B005278,4,"Great experience, highly recommended.",2026-04-29
+R005282,B005282,5,"Excellent service, will book again.",2026-04-26
+R005283,B005283,5,"Bohat acha kaam kiya, shukriya!",2026-04-27
+R005284,B005284,4,"Bohat acha kaam kiya, shukriya!",2026-04-27
+R005288,B005288,4,"Bohat acha kaam kiya, shukriya!",2026-05-02
+R005294,B005294,4,"Excellent service, will book again.",2026-04-26
+R005295,B005295,4,"Excellent service, will book again.",2026-05-01
+R005303,B005303,3,"Theek tha, aur behtar ho sakta hai.",2026-05-01
+R005311,B005311,5,Technician was polite and quick.,2026-05-01
+R005318,B005318,5,"Great experience, highly recommended.",2026-05-02
+R005319,B005319,5,Technician was polite and quick.,2026-05-04
+R005334,B005334,5,"Bohat acha kaam kiya, shukriya!",2026-05-08
+R005337,B005337,4,"Bohat acha kaam kiya, shukriya!",2026-05-07
+R005342,B005342,4,Technician was polite and quick.,2026-05-06
+R005346,B005346,5,"Very professional, came on time.",2026-05-08
+R005349,B005349,5,"Great experience, highly recommended.",2026-05-09
+R005356,B005356,4,"Very professional, came on time.",2026-05-06
+R005377,B005377,1,Rude behaviour and poor quality work.,2026-05-10
+R005378,B005378,3,Average experience.,2026-05-06
+R005380,B005380,4,"Great experience, highly recommended.",2026-05-07
+R005381,B005381,1,Overcharged compared to the app price.,2026-05-08
+R005383,B005383,4,Technician was polite and quick.,2026-05-09
+R005389,B005389,5,"Excellent service, will book again.",2026-05-09
+R005392,B005392,3,"Theek tha, aur behtar ho sakta hai.",2026-05-07
+R005393,B005393,3,Service was okay.,2026-05-08
+R005397,B005397,5,"Excellent service, will book again.",2026-05-06
+R005398,B005398,3,"Theek tha, aur behtar ho sakta hai.",2026-05-13
+R005401,B005401,5,"Great experience, highly recommended.",2026-05-07
+R005411,B005411,4,"Very professional, came on time.",2026-05-11
+R005415,B005415,5,Technician was polite and quick.,2026-05-09
+R005419,B005419,1,Booking cancelled without informing me.,2026-05-14
+R005421,B005421,5,"Bohat acha kaam kiya, shukriya!",2026-05-09
+R005422,B005422,1,"Came 2 hours late, very disappointing.",2026-05-15
+R005427,B005427,5,"Very professional, came on time.",2026-05-15
+R005428,B005428,4,"Very professional, came on time.",2026-05-11
+R005435,B005435,5,"Bohat acha kaam kiya, shukriya!",2026-05-11
+R005436,B005436,5,"Excellent service, will book again.",2026-05-15
+R005441,B005441,5,Technician was polite and quick.,2026-05-11
+R005444,B005444,5,"Great experience, highly recommended.",2026-05-10
+R005452,B005452,1,"Came 2 hours late, very disappointing.",2026-05-13
+R005457,B005457,1,Rude behaviour and poor quality work.,2026-05-11
+R005458,B005458,5,"Great experience, highly recommended.",2026-05-17
+R005460,B005460,5,"Great experience, highly recommended.",2026-05-16
+R005461,B005461,4,"Excellent service, will book again.",2026-05-14
+R005464,B005464,5,Technician was polite and quick.,2026-05-14
+R005466,B005466,4,"Very professional, came on time.",2026-05-17
+R005468,B005468,5,Technician was polite and quick.,2026-05-16
+R005474,B005474,5,"Bohat acha kaam kiya, shukriya!",2026-05-16
+R005475,B005475,4,"Excellent service, will book again.",2026-05-17
+R005477,B005477,5,"Bohat acha kaam kiya, shukriya!",2026-05-17
+R005479,B005479,3,"Theek tha, aur behtar ho sakta hai.",2026-05-17
+R005482,B005482,5,Technician was polite and quick.,2026-05-19
+R005484,B005484,2,Rude behaviour and poor quality work.,2026-05-16
+R005485,B005485,2,Booking cancelled without informing me.,2026-05-18
+R005486,B005486,3,Service was okay.,2026-05-14
+R005488,B005488,1,"Kaam adhoora chhor diya, refund chahiye.",2026-05-15
+R005490,B005490,1,Booking cancelled without informing me.,2026-05-15
+R005491,B005491,4,"Excellent service, will book again.",2026-05-15
+R005492,B005492,1,Booking cancelled without informing me.,2026-05-18
+R005494,B005494,4,Technician was polite and quick.,2026-05-20
+R005495,B005495,4,"Bohat acha kaam kiya, shukriya!",2026-05-19
+R005500,B005500,4,"Great experience, highly recommended.",2026-05-20
+R005501,B005501,1,Booking cancelled without informing me.,2026-05-17
+R005508,B005508,5,"Very professional, came on time.",2026-05-17
+R005509,B005509,4,"Very professional, came on time.",2026-05-21
+R005511,B005511,5,"Very professional, came on time.",2026-05-18
+R005513,B005513,4,"Very professional, came on time.",2026-05-15
+R005518,B005518,5,Technician was polite and quick.,2026-05-19
+R005519,B005519,2,Overcharged compared to the app price.,2026-05-19
+R005520,B005520,5,"Excellent service, will book again.",2026-05-18
+R005523,B005523,4,Technician was polite and quick.,2026-05-22
+R005527,B005527,4,"Excellent service, will book again.",2026-05-22
+R005528,B005528,5,Technician was polite and quick.,2026-05-16
+R005531,B005531,5,Technician was polite and quick.,2026-05-16
+R005534,B005534,5,Technician was polite and quick.,2026-05-22
+R005538,B005538,5,Technician was polite and quick.,2026-05-23
+R005539,B005539,4,"Excellent service, will book again.",2026-05-20
+R005543,B005543,5,Technician was polite and quick.,2026-05-18
+R005548,B005548,2,Overcharged compared to the app price.,2026-05-20
+R005550,B005550,5,"Great experience, highly recommended.",2026-05-23
+R005552,B005552,2,Booking cancelled without informing me.,2026-05-20
+R005555,B005555,2,Overcharged compared to the app price.,2026-05-19
+R005556,B005556,5,Technician was polite and quick.,2026-05-22
+R005558,B005558,3,"Theek tha, aur behtar ho sakta hai.",2026-05-20
+R005561,B005561,5,"Excellent service, will book again.",2026-05-21
+R005563,B005563,5,"Excellent service, will book again.",2026-05-24
+R005567,B005567,5,Technician was polite and quick.,2026-05-21
+R005575,B005575,1,"Kaam adhoora chhor diya, refund chahiye.",2026-05-22
+R005584,B005584,4,"Very professional, came on time.",2026-05-20
+R005586,B005586,2,Booking cancelled without informing me.,2026-05-22
+R005587,B005587,2,Booking cancelled without informing me.,2026-05-22
+R005589,B005589,2,"Kaam adhoora chhor diya, refund chahiye.",2026-05-20
+R005590,B005590,2,"Came 2 hours late, very disappointing.",2026-05-25
+R005591,B005591,5,Technician was polite and quick.,2026-05-19
+R005597,B005597,5,"Excellent service, will book again.",2026-05-21
+R005601,B005601,2,Booking cancelled without informing me.,2026-05-22
+R005611,B005611,4,"Great experience, highly recommended.",2026-05-23
+R005619,B005619,1,"Came 2 hours late, very disappointing.",2026-05-25
+R005622,B005622,5,"Excellent service, will book again.",2026-05-25
+R005624,B005624,4,"Great experience, highly recommended.",2026-05-27
+R005625,B005625,5,"Bohat acha kaam kiya, shukriya!",2026-05-22
+R005627,B005627,4,"Bohat acha kaam kiya, shukriya!",2026-05-25
+R005635,B005635,5,"Excellent service, will book again.",2026-05-27
+R005636,B005636,5,"Very professional, came on time.",2026-05-26
+R005642,B005642,1,"Came 2 hours late, very disappointing.",2026-05-24
+R005648,B005648,2,"Came 2 hours late, very disappointing.",2026-05-28
+R005649,B005649,4,"Bohat acha kaam kiya, shukriya!",2026-05-30
+R005653,B005653,5,"Very professional, came on time.",2026-05-29
+R005662,B005662,4,"Very professional, came on time.",2026-05-31
+R005666,B005666,5,"Very professional, came on time.",2026-05-28
+R005668,B005668,2,"Came 2 hours late, very disappointing.",2026-05-28
+R005674,B005674,2,Overcharged compared to the app price.,2026-06-01
+R005677,B005677,3,Average experience.,2026-05-29
+R005679,B005679,4,Technician was polite and quick.,2026-06-01
+R005680,B005680,5,"Bohat acha kaam kiya, shukriya!",2026-05-31
+R005682,B005682,4,"Great experience, highly recommended.",2026-05-30
+R005683,B005683,5,"Great experience, highly recommended.",2026-05-26
+R005686,B005686,1,Booking cancelled without informing me.,2026-05-26
+R005692,B005692,2,Rude behaviour and poor quality work.,2026-05-28
+R005695,B005695,4,"Bohat acha kaam kiya, shukriya!",2026-06-01
+R005696,B005696,5,"Bohat acha kaam kiya, shukriya!",2026-05-27
+R005700,B005700,4,"Very professional, came on time.",2026-05-31
+R005703,B005703,5,Technician was polite and quick.,2026-05-28
+R005704,B005704,5,"Great experience, highly recommended.",2026-05-29
+R005711,B005711,4,"Excellent service, will book again.",2026-06-03
+R005718,B005718,5,"Excellent service, will book again.",2026-05-30
+R005720,B005720,4,"Very professional, came on time.",2026-05-31
+R005721,B005721,2,Rude behaviour and poor quality work.,2026-06-02
+R005722,B005722,1,Rude behaviour and poor quality work.,2026-05-30
+R005724,B005724,5,Technician was polite and quick.,2026-05-30
+R005730,B005730,5,"Excellent service, will book again.",2026-06-02
+R005734,B005734,4,"Bohat acha kaam kiya, shukriya!",2026-06-03
+R005735,B005735,5,"Excellent service, will book again.",2026-06-05
+R005744,B005744,4,"Very professional, came on time.",2026-06-03
+R005745,B005745,5,"Very professional, came on time.",2026-06-04
+R005746,B005746,5,"Excellent service, will book again.",2026-06-03
+R005754,B005754,3,Average experience.,2026-05-31
+R005755,B005755,3,Service was okay.,2026-05-31
+R005758,B005758,4,Technician was polite and quick.,2026-05-31
+R005761,B005761,4,"Bohat acha kaam kiya, shukriya!",2026-06-02
+R005766,B005766,4,"Excellent service, will book again.",2026-06-05
+R005768,B005768,5,"Excellent service, will book again.",2026-06-05
+R005772,B005772,2,"Kaam adhoora chhor diya, refund chahiye.",2026-06-04
+R005779,B005779,2,Rude behaviour and poor quality work.,2026-06-01
+R005783,B005783,4,"Excellent service, will book again.",2026-06-01
+R005797,B005797,5,"Great experience, highly recommended.",2026-06-08
+R005798,B005798,5,"Excellent service, will book again.",2026-06-03
+R005800,B005800,4,"Very professional, came on time.",2026-06-05
+R005803,B005803,5,"Bohat acha kaam kiya, shukriya!",2026-06-06
+R005804,B005804,2,Overcharged compared to the app price.,2026-06-03
+R005809,B005809,4,"Great experience, highly recommended.",2026-06-06
+R005812,B005812,4,Technician was polite and quick.,2026-06-08
+R005813,B005813,3,Average experience.,2026-06-08
+R005814,B005814,4,Technician was polite and quick.,2026-06-05
+R005815,B005815,5,Technician was polite and quick.,2026-06-07
+R005817,B005817,4,"Excellent service, will book again.",2026-06-07
+R005821,B005821,5,"Bohat acha kaam kiya, shukriya!",2026-06-04
+R005826,B005826,2,Rude behaviour and poor quality work.,2026-06-08
+R005827,B005827,1,Rude behaviour and poor quality work.,2026-06-09
+R005831,B005831,5,"Great experience, highly recommended.",2026-06-06
+R005832,B005832,3,Service was okay.,2026-06-07
+R005833,B005833,5,"Very professional, came on time.",2026-06-10
+R005839,B005839,4,Technician was polite and quick.,2026-06-06
+R005843,B005843,4,"Great experience, highly recommended.",2026-06-07
+R005846,B005846,5,"Great experience, highly recommended.",2026-06-11
+R005849,B005849,3,Service was okay.,2026-06-09
+R005853,B005853,5,"Great experience, highly recommended.",2026-06-07
+R005860,B005860,4,"Great experience, highly recommended.",2026-06-12
+R005863,B005863,4,"Bohat acha kaam kiya, shukriya!",2026-06-09
+R005864,B005864,4,"Very professional, came on time.",2026-06-09
+R005865,B005865,2,Overcharged compared to the app price.,2026-06-13
+R005867,B005867,3,"Theek tha, aur behtar ho sakta hai.",2026-06-07
+R005874,B005874,2,Rude behaviour and poor quality work.,2026-06-13
+R005884,B005884,5,"Bohat acha kaam kiya, shukriya!",2026-06-13
+R005885,B005885,5,"Very professional, came on time.",2026-06-13
+R005889,B005889,5,"Very professional, came on time.",2026-06-09
+R005894,B005894,4,"Very professional, came on time.",2026-06-11
+R005902,B005902,3,Service was okay.,2026-06-11
+R005903,B005903,5,"Great experience, highly recommended.",2026-06-15
+R005904,B005904,5,"Great experience, highly recommended.",2026-06-10
+R005912,B005912,4,Technician was polite and quick.,2026-06-14
+R005916,B005916,5,Technician was polite and quick.,2026-06-14
+R005926,B005926,5,Technician was polite and quick.,2026-06-12
+R005928,B005928,5,"Very professional, came on time.",2026-06-12
+R005931,B005931,2,Rude behaviour and poor quality work.,2026-06-11
+R005934,B005934,1,"Kaam adhoora chhor diya, refund chahiye.",2026-06-12
+R005938,B005938,4,Technician was polite and quick.,2026-06-14
+R005939,B005939,5,"Excellent service, will book again.",2026-06-17
+R005944,B005944,5,"Very professional, came on time.",2026-06-12
+R005946,B005946,5,"Very professional, came on time.",2026-06-14
+R005949,B005949,3,"Theek tha, aur behtar ho sakta hai.",2026-06-14
+R005954,B005954,1,Overcharged compared to the app price.,2026-06-14
+R005955,B005955,3,Average experience.,2026-06-16
+R005965,B005965,4,"Great experience, highly recommended.",2026-06-19
+R005967,B005967,5,"Great experience, highly recommended.",2026-06-16
+R005973,B005973,3,"Theek tha, aur behtar ho sakta hai.",2026-06-19
+R005976,B005976,5,Technician was polite and quick.,2026-06-19
+R005978,B005978,4,"Very professional, came on time.",2026-06-16
+R005984,B005984,4,Technician was polite and quick.,2026-06-21
+R005992,B005992,4,"Excellent service, will book again.",2026-06-20
+R005993,B005993,4,"Great experience, highly recommended.",2026-06-19
+R005995,B005995,4,"Bohat acha kaam kiya, shukriya!",2026-06-16
+R006000,B006000,1,Rude behaviour and poor quality work.,2026-06-19
+R006004,B006004,3,Service was okay.,2026-06-20
+R006015,B006015,3,Service was okay.,2026-06-23
+R006017,B006017,3,Average experience.,2026-06-22
+R006018,B006018,4,Technician was polite and quick.,2026-06-24
+R006020,B006020,5,"Bohat acha kaam kiya, shukriya!",2026-06-22
+R006021,B006021,4,Technician was polite and quick.,2026-06-23
+R006024,B006024,5,"Very professional, came on time.",2026-06-24
+R006033,B006033,5,"Bohat acha kaam kiya, shukriya!",2026-06-22
+R006035,B006035,2,"Came 2 hours late, very disappointing.",2026-06-22
+R006053,B006053,2,"Kaam adhoora chhor diya, refund chahiye.",2026-06-24
+R006057,B006057,4,Technician was polite and quick.,2026-06-20
+R006064,B006064,5,"Excellent service, will book again.",2026-06-26
+R006065,B006065,4,Technician was polite and quick.,2026-06-23
+R006069,B006069,5,"Bohat acha kaam kiya, shukriya!",2026-06-25
+R006076,B006076,4,"Great experience, highly recommended.",2026-06-23
+R006078,B006078,2,Rude behaviour and poor quality work.,2026-06-26
+R006079,B006079,4,"Excellent service, will book again.",2026-06-23
+R006080,B006080,5,"Great experience, highly recommended.",2026-06-21
+R006081,B006081,5,"Bohat acha kaam kiya, shukriya!",2026-06-26
+R006085,B006085,5,"Bohat acha kaam kiya, shukriya!",2026-06-26
+R006086,B006086,5,"Great experience, highly recommended.",2026-06-27
+R006087,B006087,5,"Bohat acha kaam kiya, shukriya!",2026-06-28
+R006089,B006089,5,"Excellent service, will book again.",2026-06-26
+R006090,B006090,1,"Came 2 hours late, very disappointing.",2026-06-24
+R006095,B006095,2,"Kaam adhoora chhor diya, refund chahiye.",2026-06-25
+R006101,B006101,5,Technician was polite and quick.,2026-06-23
+R006102,B006102,5,"Bohat acha kaam kiya, shukriya!",2026-06-27
+R006103,B006103,5,"Excellent service, will book again.",2026-06-26
+R006107,B006107,3,Average experience.,2026-06-25
+R006108,B006108,5,"Great experience, highly recommended.",2026-06-27
+R006111,B006111,5,"Excellent service, will book again.",2026-06-25
+R006112,B006112,5,Technician was polite and quick.,2026-06-27
+R006117,B006117,2,"Came 2 hours late, very disappointing.",2026-06-25
+R006121,B006121,5,"Great experience, highly recommended.",2026-06-25
+R006126,B006126,5,"Excellent service, will book again.",2026-06-29
+R006131,B006131,5,"Excellent service, will book again.",2026-06-30
+R006135,B006135,5,"Great experience, highly recommended.",2026-06-27
+R006136,B006136,3,Service was okay.,2026-06-28
+R006139,B006139,5,"Bohat acha kaam kiya, shukriya!",2026-06-30
+R006145,B006145,4,"Excellent service, will book again.",2026-07-01
+R006147,B006147,5,"Excellent service, will book again.",2026-06-29
+R006151,B006151,2,Booking cancelled without informing me.,2026-06-29
+R006163,B006163,4,"Great experience, highly recommended.",2026-06-30
+R006165,B006165,4,"Great experience, highly recommended.",2026-06-29
+R006170,B006170,5,"Very professional, came on time.",2026-06-30
+R006174,B006174,1,"Came 2 hours late, very disappointing.",2026-06-28
+R006178,B006178,5,Technician was polite and quick.,2026-07-04
+R006184,B006184,5,"Excellent service, will book again.",2026-06-30
+R006185,B006185,4,"Bohat acha kaam kiya, shukriya!",2026-06-28
+R006189,B006189,2,"Kaam adhoora chhor diya, refund chahiye.",2026-07-05
+R006191,B006191,5,Technician was polite and quick.,2026-06-29
+R006192,B006192,5,"Great experience, highly recommended.",2026-07-02
+R006193,B006193,4,"Excellent service, will book again.",2026-06-30
+R006199,B006199,4,"Excellent service, will book again.",2026-06-29
+R006203,B006203,5,"Excellent service, will book again.",2026-06-30
+R006204,B006204,5,"Great experience, highly recommended.",2026-07-02
+R006208,B006208,4,"Excellent service, will book again.",2026-07-03
+R006223,B006223,1,"Kaam adhoora chhor diya, refund chahiye.",2026-07-03
+R006229,B006229,3,"Theek tha, aur behtar ho sakta hai.",2026-07-07
+R006230,B006230,4,"Excellent service, will book again.",2026-07-02
+R006235,B006235,3,"Theek tha, aur behtar ho sakta hai.",2026-07-02
+R006240,B006240,4,"Bohat acha kaam kiya, shukriya!",2026-07-06
+R006242,B006242,4,"Very professional, came on time.",2026-07-05
+R006243,B006243,4,"Bohat acha kaam kiya, shukriya!",2026-07-02
+R006244,B006244,3,Average experience.,2026-07-08
+R006247,B006247,5,"Bohat acha kaam kiya, shukriya!",2026-07-07
+R006250,B006250,5,"Excellent service, will book again.",2026-07-04
+R006251,B006251,3,Average experience.,2026-07-05
+R006253,B006253,2,"Came 2 hours late, very disappointing.",2026-07-07
+R006254,B006254,5,"Excellent service, will book again.",2026-07-07
+R006256,B006256,5,"Great experience, highly recommended.",2026-07-06
+R006257,B006257,4,"Very professional, came on time.",2026-07-04
+R006260,B006260,5,"Excellent service, will book again.",2026-07-06
+R006261,B006261,5,"Very professional, came on time.",2026-07-07
+R006266,B006266,2,Booking cancelled without informing me.,2026-07-05
+R006268,B006268,2,"Kaam adhoora chhor diya, refund chahiye.",2026-07-08
+R006271,B006271,5,Technician was polite and quick.,2026-07-09
+R006275,B006275,2,Rude behaviour and poor quality work.,2026-07-05
+R006280,B006280,5,"Bohat acha kaam kiya, shukriya!",2026-07-05
+R006309,B006309,5,"Excellent service, will book again.",2026-07-11
+R006311,B006311,5,"Excellent service, will book again.",2026-07-09
+R006318,B006318,4,"Excellent service, will book again.",2026-07-09
+R006321,B006321,2,Booking cancelled without informing me.,2026-07-11
+R006322,B006322,4,"Bohat acha kaam kiya, shukriya!",2026-07-11
+R006324,B006324,1,"Came 2 hours late, very disappointing.",2026-07-14
+R006326,B006326,4,"Very professional, came on time.",2026-07-09
+R006330,B006330,3,"Theek tha, aur behtar ho sakta hai.",2026-07-13
+R006332,B006332,5,Technician was polite and quick.,2026-07-10
+R006334,B006334,5,"Very professional, came on time.",2026-07-11
+R006345,B006345,1,Booking cancelled without informing me.,2026-07-10
+R006348,B006348,4,Technician was polite and quick.,2026-07-16
+R006349,B006349,3,"Theek tha, aur behtar ho sakta hai.",2026-07-14
+R006351,B006351,4,"Excellent service, will book again.",2026-07-12
+R006352,B006352,2,Overcharged compared to the app price.,2026-07-16
+R006360,B006360,5,Technician was polite and quick.,2026-07-11
+R006368,B006368,3,Service was okay.,2026-07-13
+R006376,B006376,5,"Very professional, came on time.",2026-07-16
+R006378,B006378,2,Rude behaviour and poor quality work.,2026-07-14
+R006381,B006381,4,"Excellent service, will book again.",2026-07-12
+R006384,B006384,4,"Very professional, came on time.",2026-07-12
+R006386,B006386,4,"Bohat acha kaam kiya, shukriya!",2026-07-17
+R006390,B006390,4,Technician was polite and quick.,2026-07-18
+R006392,B006392,5,"Excellent service, will book again.",2026-07-15
+R006400,B006400,4,Technician was polite and quick.,2026-07-17
+R006401,B006401,5,"Excellent service, will book again.",2026-07-14
+R006405,B006405,4,"Very professional, came on time.",2026-07-14
+R006407,B006407,1,"Came 2 hours late, very disappointing.",2026-07-14
+R006412,B006412,5,"Great experience, highly recommended.",2026-07-14
+R006413,B006413,5,"Great experience, highly recommended.",2026-07-15
+R006417,B006417,1,Rude behaviour and poor quality work.,2026-07-15
+R006421,B006421,5,"Excellent service, will book again.",2026-07-14
+R006430,B006430,5,"Very professional, came on time.",2026-07-18
+R006433,B006433,4,"Great experience, highly recommended.",2026-07-18
+R006441,B006441,1,"Came 2 hours late, very disappointing.",2026-07-16
+R006442,B006442,4,"Very professional, came on time.",2026-07-19
+R006443,B006443,3,"Theek tha, aur behtar ho sakta hai.",2026-07-21
+R006444,B006444,3,Average experience.,2026-07-19
+R006450,B006450,4,"Excellent service, will book again.",2026-07-21
+R006454,B006454,4,"Very professional, came on time.",2026-07-20
+R006463,B006463,5,Technician was polite and quick.,2026-07-20
+R006466,B006466,1,Booking cancelled without informing me.,2026-07-20
+R006475,B006475,5,Technician was polite and quick.,2026-07-17
+R006476,B006476,4,"Very professional, came on time.",2026-07-23
+R006484,B006484,2,"Came 2 hours late, very disappointing.",2026-07-22
+R006486,B006486,4,Technician was polite and quick.,2026-07-24
+R006487,B006487,3,Average experience.,2026-07-20
+R006492,B006492,4,"Very professional, came on time.",2026-07-25
+R006499,B006499,2,"Kaam adhoora chhor diya, refund chahiye.",2026-07-25
+R006500,B006500,5,"Very professional, came on time.",2026-07-23
+R006508,B006508,5,"Great experience, highly recommended.",2026-07-26
+R006528,B006528,5,"Very professional, came on time.",2026-07-25
+R006529,B006529,3,"Theek tha, aur behtar ho sakta hai.",2026-07-25
+R006531,B006531,4,"Excellent service, will book again.",2026-07-27
+R006534,B006534,4,"Great experience, highly recommended.",2026-07-26
+R006536,B006536,4,"Great experience, highly recommended.",2026-07-23
+R006537,B006537,2,"Kaam adhoora chhor diya, refund chahiye.",2026-07-23
+R006541,B006541,3,"Theek tha, aur behtar ho sakta hai.",2026-07-26
+R006545,B006545,4,"Bohat acha kaam kiya, shukriya!",2026-07-26
+R006547,B006547,5,Technician was polite and quick.,2026-07-23
+R006553,B006553,2,Booking cancelled without informing me.,2026-07-26
+R006554,B006554,5,"Bohat acha kaam kiya, shukriya!",2026-07-25
+R006560,B006560,5,Technician was polite and quick.,2026-07-23
+R006565,B006565,5,Technician was polite and quick.,2026-07-25
+R006568,B006568,4,"Bohat acha kaam kiya, shukriya!",2026-07-23
+R006571,B006571,5,Technician was polite and quick.,2026-07-27
+R006583,B006583,4,"Great experience, highly recommended.",2026-07-28
+R006586,B006586,5,Technician was polite and quick.,2026-07-26
+R006589,B006589,4,"Great experience, highly recommended.",2026-07-28
+R006590,B006590,4,Technician was polite and quick.,2026-07-26
+R006594,B006594,4,"Great experience, highly recommended.",2026-07-26
+R006596,B006596,5,"Excellent service, will book again.",2026-07-28
+R006605,B006605,4,"Excellent service, will book again.",2026-07-29
+R006611,B006611,2,Rude behaviour and poor quality work.,2026-07-28
+R006613,B006613,5,"Excellent service, will book again.",2026-07-28
+R006615,B006615,4,"Excellent service, will book again.",2026-07-31
+R006617,B006617,5,"Excellent service, will book again.",2026-07-27
+R006624,B006624,5,"Excellent service, will book again.",2026-07-29
+R006630,B006630,5,Technician was polite and quick.,2026-08-02
+R006634,B006634,2,Rude behaviour and poor quality work.,2026-08-03
+R006636,B006636,3,Average experience.,2026-07-30
+R006640,B006640,3,Average experience.,2026-08-01
+R006642,B006642,5,"Bohat acha kaam kiya, shukriya!",2026-07-31
+R006644,B006644,4,Technician was polite and quick.,2026-07-28
+R006646,B006646,4,"Very professional, came on time.",2026-07-28
+R006650,B006650,4,Technician was polite and quick.,2026-08-04
+R006653,B006653,1,Booking cancelled without informing me.,2026-08-01
+R006654,B006654,4,"Very professional, came on time.",2026-08-04
+R006655,B006655,5,"Great experience, highly recommended.",2026-08-01
+R006657,B006657,1,Booking cancelled without informing me.,2026-08-03
+R006659,B006659,5,Technician was polite and quick.,2026-07-30
+R006670,B006670,3,Service was okay.,2026-07-30
+R006682,B006682,2,Booking cancelled without informing me.,2026-08-06
+R006685,B006685,4,"Great experience, highly recommended.",2026-08-04
+R006693,B006693,4,Technician was polite and quick.,2026-08-02
+R006694,B006694,2,"Came 2 hours late, very disappointing.",2026-08-04
+R006696,B006696,4,"Bohat acha kaam kiya, shukriya!",2026-08-01
+R006699,B006699,2,Booking cancelled without informing me.,2026-08-04
+R006701,B006701,2,"Came 2 hours late, very disappointing.",2026-08-06
+R006702,B006702,5,Technician was polite and quick.,2026-08-05
+R006707,B006707,5,"Excellent service, will book again.",2026-08-03
+R006718,B006718,5,"Excellent service, will book again.",2026-08-09
+R006719,B006719,5,"Excellent service, will book again.",2026-08-08
+R006720,B006720,1,"Came 2 hours late, very disappointing.",2026-08-05
+R006722,B006722,5,"Very professional, came on time.",2026-08-09
+R006723,B006723,5,"Very professional, came on time.",2026-08-05
+R006725,B006725,5,"Very professional, came on time.",2026-08-08
+R006726,B006726,5,"Bohat acha kaam kiya, shukriya!",2026-08-03
+R006733,B006733,4,"Bohat acha kaam kiya, shukriya!",2026-08-03
+R006735,B006735,5,"Excellent service, will book again.",2026-08-08
+R006736,B006736,5,"Excellent service, will book again.",2026-08-09
+R006738,B006738,4,"Very professional, came on time.",2026-08-08
+R006739,B006739,3,Average experience.,2026-08-08
+R006741,B006741,5,"Bohat acha kaam kiya, shukriya!",2026-08-03
+R006743,B006743,4,"Bohat acha kaam kiya, shukriya!",2026-08-04
+R006744,B006744,5,"Very professional, came on time.",2026-08-10
+R006745,B006745,1,"Kaam adhoora chhor diya, refund chahiye.",2026-08-10
+R006747,B006747,4,"Excellent service, will book again.",2026-08-08
+R006753,B006753,4,Technician was polite and quick.,2026-08-09
+R006756,B006756,5,"Excellent service, will book again.",2026-08-10
+R006757,B006757,1,"Came 2 hours late, very disappointing.",2026-08-07
+R006759,B006759,5,"Great experience, highly recommended.",2026-08-09
+R006762,B006762,3,Average experience.,2026-08-07
+R006763,B006763,5,"Very professional, came on time.",2026-08-08
+R006764,B006764,2,Booking cancelled without informing me.,2026-08-08
+R006767,B006767,1,"Came 2 hours late, very disappointing.",2026-08-07
+R006770,B006770,4,"Excellent service, will book again.",2026-08-11
+R006772,B006772,4,"Excellent service, will book again.",2026-08-09
+R006775,B006775,5,"Excellent service, will book again.",2026-08-11
+R006776,B006776,1,"Kaam adhoora chhor diya, refund chahiye.",2026-08-11
+R006777,B006777,5,"Great experience, highly recommended.",2026-08-11
+R006784,B006784,5,Technician was polite and quick.,2026-08-10
+R006785,B006785,5,"Excellent service, will book again.",2026-08-11
+R006790,B006790,5,"Great experience, highly recommended.",2026-08-09
+R006792,B006792,5,"Great experience, highly recommended.",2026-08-11
+R006793,B006793,4,"Excellent service, will book again.",2026-08-08
+R006794,B006794,3,Service was okay.,2026-08-10
+R006796,B006796,4,"Excellent service, will book again.",2026-08-07
+R006797,B006797,4,"Great experience, highly recommended.",2026-08-09
+R006800,B006800,4,"Great experience, highly recommended.",2026-08-13
+R006804,B006804,2,Booking cancelled without informing me.,2026-08-12
+R006815,B006815,1,Booking cancelled without informing me.,2026-08-15
+R006816,B006816,5,"Very professional, came on time.",2026-08-15
+R006818,B006818,4,"Excellent service, will book again.",2026-08-11
+R006822,B006822,4,"Very professional, came on time.",2026-08-13
+R006823,B006823,5,"Bohat acha kaam kiya, shukriya!",2026-08-10
+R006825,B006825,5,"Very professional, came on time.",2026-08-12
+R006826,B006826,2,Rude behaviour and poor quality work.,2026-08-12
+R006827,B006827,4,"Excellent service, will book again.",2026-08-13
+R006829,B006829,4,"Very professional, came on time.",2026-08-13
+R006834,B006834,5,Technician was polite and quick.,2026-08-13
+R006842,B006842,4,Technician was polite and quick.,2026-08-16
+R006851,B006851,4,"Bohat acha kaam kiya, shukriya!",2026-08-14
+R006852,B006852,4,"Very professional, came on time.",2026-08-12
+R006860,B006860,5,"Bohat acha kaam kiya, shukriya!",2026-08-13
+R006861,B006861,5,"Very professional, came on time.",2026-08-17
+R006863,B006863,4,"Great experience, highly recommended.",2026-08-14
+R006868,B006868,5,"Very professional, came on time.",2026-08-18
+R006871,B006871,5,"Bohat acha kaam kiya, shukriya!",2026-08-18
+R006873,B006873,4,"Great experience, highly recommended.",2026-08-15
+R006875,B006875,2,"Kaam adhoora chhor diya, refund chahiye.",2026-08-19
+R006878,B006878,4,"Very professional, came on time.",2026-08-16
+R006883,B006883,4,"Very professional, came on time.",2026-08-20
+R006888,B006888,1,Rude behaviour and poor quality work.,2026-08-14
+R006896,B006896,2,Booking cancelled without informing me.,2026-08-19
+R006901,B006901,4,"Very professional, came on time.",2026-08-18
+R006902,B006902,2,Overcharged compared to the app price.,2026-08-20
+R006912,B006912,4,"Great experience, highly recommended.",2026-08-18
+R006914,B006914,5,"Great experience, highly recommended.",2026-08-20
+R006920,B006920,4,"Excellent service, will book again.",2026-08-20
+R006923,B006923,4,"Very professional, came on time.",2026-08-19
+R006924,B006924,1,"Came 2 hours late, very disappointing.",2026-08-19
+R006925,B006925,1,Rude behaviour and poor quality work.,2026-08-22
+R006930,B006930,5,"Very professional, came on time.",2026-08-20
+R006933,B006933,5,Technician was polite and quick.,2026-08-17
+R006934,B006934,5,"Excellent service, will book again.",2026-08-19
+R006937,B006937,5,"Very professional, came on time.",2026-08-21
+R006947,B006947,3,Average experience.,2026-08-18
+R006948,B006948,4,"Great experience, highly recommended.",2026-08-19
+R006949,B006949,5,Technician was polite and quick.,2026-08-22
+R006954,B006954,4,"Great experience, highly recommended.",2026-08-22
+R006956,B006956,3,Service was okay.,2026-08-20
+R006962,B006962,3,"Theek tha, aur behtar ho sakta hai.",2026-08-23
+R006963,B006963,5,"Bohat acha kaam kiya, shukriya!",2026-08-24
+R006964,B006964,2,Booking cancelled without informing me.,2026-08-23
+R006965,B006965,4,"Excellent service, will book again.",2026-08-22
+R006969,B006969,4,"Great experience, highly recommended.",2026-08-24
+R006972,B006972,3,Average experience.,2026-08-20
+R006973,B006973,5,Technician was polite and quick.,2026-08-21
+R006977,B006977,5,"Great experience, highly recommended.",2026-08-24
+R006981,B006981,3,Service was okay.,2026-08-25
+R006982,B006982,2,"Kaam adhoora chhor diya, refund chahiye.",2026-08-22
+R006987,B006987,3,Service was okay.,2026-08-25
+R006988,B006988,5,"Bohat acha kaam kiya, shukriya!",2026-08-27
+R006992,B006992,5,Technician was polite and quick.,2026-08-26
+R006995,B006995,5,"Great experience, highly recommended.",2026-08-27
+R006997,B006997,4,"Bohat acha kaam kiya, shukriya!",2026-08-22
+R006999,B006999,5,"Excellent service, will book again.",2026-08-28
+R007005,B007005,2,Rude behaviour and poor quality work.,2026-08-25
+R007006,B007006,4,"Very professional, came on time.",2026-08-22
+R007022,B007022,5,"Excellent service, will book again.",2026-08-25
+R007023,B007023,3,Service was okay.,2026-08-29
+R007030,B007030,5,"Bohat acha kaam kiya, shukriya!",2026-08-29
+R007033,B007033,3,"Theek tha, aur behtar ho sakta hai.",2026-08-29
+R007035,B007035,3,"Theek tha, aur behtar ho sakta hai.",2026-08-27
+R007038,B007038,5,"Very professional, came on time.",2026-08-30
+R007040,B007040,4,"Great experience, highly recommended.",2026-08-25
+R007041,B007041,5,"Great experience, highly recommended.",2026-08-27
+R007044,B007044,4,"Excellent service, will book again.",2026-08-27
+R007050,B007050,4,"Great experience, highly recommended.",2026-08-28
+R007060,B007060,4,"Very professional, came on time.",2026-08-25
+R007068,B007068,5,Technician was polite and quick.,2026-08-26
+R007072,B007072,5,"Great experience, highly recommended.",2026-08-26
+R007075,B007075,4,"Very professional, came on time.",2026-09-01
+R007077,B007077,4,"Great experience, highly recommended.",2026-08-29
+R007079,B007079,5,"Bohat acha kaam kiya, shukriya!",2026-08-31
+R007087,B007087,2,Overcharged compared to the app price.,2026-09-02
+R007088,B007088,5,"Very professional, came on time.",2026-08-29
+R007097,B007097,4,"Very professional, came on time.",2026-08-29
+R007098,B007098,4,"Bohat acha kaam kiya, shukriya!",2026-08-28
+R007101,B007101,3,Service was okay.,2026-08-28
+R007102,B007102,4,"Bohat acha kaam kiya, shukriya!",2026-09-02
+R007104,B007104,5,"Great experience, highly recommended.",2026-08-30
+R007109,B007109,4,Technician was polite and quick.,2026-09-02
+R007112,B007112,5,"Very professional, came on time.",2026-09-03
+R007116,B007116,4,"Bohat acha kaam kiya, shukriya!",2026-08-30
+R007117,B007117,4,Technician was polite and quick.,2026-09-03
+R007121,B007121,4,"Very professional, came on time.",2026-09-02
+R007122,B007122,5,"Bohat acha kaam kiya, shukriya!",2026-08-30
+R007125,B007125,2,Booking cancelled without informing me.,2026-09-02
+R007128,B007128,3,Service was okay.,2026-09-02
+R007130,B007130,5,Technician was polite and quick.,2026-09-01
+R007134,B007134,5,"Very professional, came on time.",2026-09-02
+R007141,B007141,4,"Great experience, highly recommended.",2026-09-01
+R007143,B007143,2,Booking cancelled without informing me.,2026-09-03
+R007145,B007145,5,"Very professional, came on time.",2026-09-06
+R007146,B007146,5,Technician was polite and quick.,2026-09-06
+R007148,B007148,4,Technician was polite and quick.,2026-09-04
+R007156,B007156,1,Booking cancelled without informing me.,2026-09-05
+R007160,B007160,5,"Bohat acha kaam kiya, shukriya!",2026-09-02
+R007164,B007164,5,"Bohat acha kaam kiya, shukriya!",2026-09-01
+R007172,B007172,5,"Excellent service, will book again.",2026-09-05
+R007173,B007173,4,"Excellent service, will book again.",2026-09-03
+R007176,B007176,3,Average experience.,2026-09-07
+R007177,B007177,5,"Great experience, highly recommended.",2026-09-03
+R007178,B007178,2,"Came 2 hours late, very disappointing.",2026-09-07
+R007185,B007185,5,"Very professional, came on time.",2026-09-04
+R007186,B007186,5,Technician was polite and quick.,2026-09-10
+R007193,B007193,4,"Very professional, came on time.",2026-09-06
+R007194,B007194,5,"Very professional, came on time.",2026-09-08
+R007201,B007201,5,"Great experience, highly recommended.",2026-09-07
+R007216,B007216,4,Technician was polite and quick.,2026-09-07
+R007217,B007217,5,Technician was polite and quick.,2026-09-12
+R007221,B007221,4,"Very professional, came on time.",2026-09-10
+R007223,B007223,3,Service was okay.,2026-09-11
+R007225,B007225,2,"Came 2 hours late, very disappointing.",2026-09-10
+R007226,B007226,4,"Great experience, highly recommended.",2026-09-14
+R007230,B007230,4,"Great experience, highly recommended.",2026-09-12
+R007234,B007234,4,"Excellent service, will book again.",2026-09-14
+R007235,B007235,5,"Bohat acha kaam kiya, shukriya!",2026-09-15
+R007236,B007236,4,"Very professional, came on time.",2026-09-15
+R007240,B007240,5,Technician was polite and quick.,2026-09-11
+R007243,B007243,2,Overcharged compared to the app price.,2026-09-12
+R007247,B007247,5,"Bohat acha kaam kiya, shukriya!",2026-09-16
+R007250,B007250,3,"Theek tha, aur behtar ho sakta hai.",2026-09-18
+R007263,B007263,5,"Very professional, came on time.",2026-09-19
+R007268,B007268,5,"Very professional, came on time.",2026-09-15
+R007272,B007272,2,Rude behaviour and poor quality work.,2026-09-14
+R007274,B007274,3,"Theek tha, aur behtar ho sakta hai.",2026-09-19
+R007276,B007276,5,"Great experience, highly recommended.",2026-09-16
+R007277,B007277,3,Average experience.,2026-09-18
+R007278,B007278,5,"Bohat acha kaam kiya, shukriya!",2026-09-20
+R007279,B007279,2,Overcharged compared to the app price.,2026-09-14
+R007280,B007280,1,"Kaam adhoora chhor diya, refund chahiye.",2026-09-16
+R007289,B007289,5,"Very professional, came on time.",2026-09-19
+R007293,B007293,5,"Great experience, highly recommended.",2026-09-15
+R007294,B007294,5,"Bohat acha kaam kiya, shukriya!",2026-09-21
+R007295,B007295,5,Technician was polite and quick.,2026-09-18
+R007316,B007316,4,"Bohat acha kaam kiya, shukriya!",2026-09-23
+R007317,B007317,4,Technician was polite and quick.,2026-09-23
+R007318,B007318,4,"Bohat acha kaam kiya, shukriya!",2026-09-23
+R007323,B007323,1,Rude behaviour and poor quality work.,2026-09-23
+R007327,B007327,5,"Excellent service, will book again.",2026-09-21
+R007334,B007334,4,"Bohat acha kaam kiya, shukriya!",2026-09-21
+R007337,B007337,5,"Very professional, came on time.",2026-09-24
+R007339,B007339,5,"Bohat acha kaam kiya, shukriya!",2026-09-20
+R007341,B007341,2,Overcharged compared to the app price.,2026-09-22
+R007342,B007342,3,"Theek tha, aur behtar ho sakta hai.",2026-09-24
+R007344,B007344,5,"Very professional, came on time.",2026-09-25
+R007347,B007347,1,Booking cancelled without informing me.,2026-09-22
+R007348,B007348,4,"Great experience, highly recommended.",2026-09-25
+R007351,B007351,5,"Bohat acha kaam kiya, shukriya!",2026-09-26
+R007352,B007352,5,Technician was polite and quick.,2026-09-23
+R007359,B007359,5,"Very professional, came on time.",2026-09-21
+R007360,B007360,5,"Bohat acha kaam kiya, shukriya!",2026-09-21
+R007361,B007361,5,"Very professional, came on time.",2026-09-21
+R007366,B007366,4,"Very professional, came on time.",2026-09-27
+R007367,B007367,2,"Came 2 hours late, very disappointing.",2026-09-25
+R007371,B007371,4,Technician was polite and quick.,2026-09-26
+R007377,B007377,4,"Bohat acha kaam kiya, shukriya!",2026-09-21
+R007378,B007378,5,"Bohat acha kaam kiya, shukriya!",2026-09-26
+R007381,B007381,5,"Excellent service, will book again.",2026-09-23
+R007390,B007390,3,"Theek tha, aur behtar ho sakta hai.",2026-09-27
+R007391,B007391,5,Technician was polite and quick.,2026-09-23
+R007400,B007400,5,"Very professional, came on time.",2026-09-28
+R007401,B007401,5,"Bohat acha kaam kiya, shukriya!",2026-09-28
+R007405,B007405,3,"Theek tha, aur behtar ho sakta hai.",2026-09-29
+R007416,B007416,5,Technician was polite and quick.,2026-09-26
+R007418,B007418,3,"Theek tha, aur behtar ho sakta hai.",2026-09-27
+R007420,B007420,5,"Very professional, came on time.",2026-09-28
+R007426,B007426,4,Technician was polite and quick.,2026-10-01
+R007429,B007429,3,Average experience.,2026-10-03
+R007432,B007432,4,"Very professional, came on time.",2026-09-28
+R007442,B007442,3,Service was okay.,2026-09-28
+R007446,B007446,5,"Bohat acha kaam kiya, shukriya!",2026-09-30
+R007447,B007447,5,"Bohat acha kaam kiya, shukriya!",2026-09-29
+R007459,B007459,1,"Came 2 hours late, very disappointing.",2026-10-01
+R007465,B007465,4,"Excellent service, will book again.",2026-10-05
+R007469,B007469,4,Technician was polite and quick.,2026-10-05
+R007472,B007472,5,"Very professional, came on time.",2026-10-03
+R007476,B007476,4,"Great experience, highly recommended.",2026-10-06
+R007477,B007477,2,"Kaam adhoora chhor diya, refund chahiye.",2026-10-03
+R007481,B007481,1,Rude behaviour and poor quality work.,2026-10-05
+R007483,B007483,5,"Very professional, came on time.",2026-10-05
+R007486,B007486,5,Technician was polite and quick.,2026-10-03
+R007489,B007489,4,"Bohat acha kaam kiya, shukriya!",2026-10-04
+R007496,B007496,5,"Bohat acha kaam kiya, shukriya!",2026-10-06
+R007499,B007499,5,"Excellent service, will book again.",2026-10-06
+R007501,B007501,2,"Came 2 hours late, very disappointing.",2026-10-04
+R007505,B007505,4,"Excellent service, will book again.",2026-10-05
+R007506,B007506,4,"Great experience, highly recommended.",2026-10-08
+R007515,B007515,1,Overcharged compared to the app price.,2026-10-08
+R007525,B007525,4,"Great experience, highly recommended.",2026-10-09
+R007528,B007528,5,"Very professional, came on time.",2026-10-12
+R007536,B007536,3,"Theek tha, aur behtar ho sakta hai.",2026-10-07
+R007537,B007537,3,"Theek tha, aur behtar ho sakta hai.",2026-10-08
+R007538,B007538,4,"Excellent service, will book again.",2026-10-08
+R007539,B007539,5,"Very professional, came on time.",2026-10-07
+R007551,B007551,5,"Excellent service, will book again.",2026-10-12
+R007558,B007558,2,"Came 2 hours late, very disappointing.",2026-10-17
+R007559,B007559,4,"Very professional, came on time.",2026-10-13
+R007565,B007565,4,"Excellent service, will book again.",2026-10-14
+R007566,B007566,2,"Kaam adhoora chhor diya, refund chahiye.",2026-10-11
+R007569,B007569,4,"Bohat acha kaam kiya, shukriya!",2026-10-14
+R007570,B007570,5,Technician was polite and quick.,2026-10-14
+R007573,B007573,4,"Excellent service, will book again.",2026-10-14
+R007574,B007574,5,"Excellent service, will book again.",2026-10-11
+R007579,B007579,4,"Bohat acha kaam kiya, shukriya!",2026-10-13
+R007587,B007587,2,"Kaam adhoora chhor diya, refund chahiye.",2026-10-12
+R007588,B007588,3,Service was okay.,2026-10-15
+R007594,B007594,5,"Excellent service, will book again.",2026-10-19
+R007598,B007598,5,"Very professional, came on time.",2026-10-19
+R007604,B007604,4,"Excellent service, will book again.",2026-10-17
+R007606,B007606,3,"Theek tha, aur behtar ho sakta hai.",2026-10-15
+R007607,B007607,2,"Kaam adhoora chhor diya, refund chahiye.",2026-10-16
+R007608,B007608,5,"Great experience, highly recommended.",2026-10-15
+R007609,B007609,3,Average experience.,2026-10-16
+R007610,B007610,3,"Theek tha, aur behtar ho sakta hai.",2026-10-17
+R007611,B007611,1,Overcharged compared to the app price.,2026-10-17
+R007619,B007619,5,"Excellent service, will book again.",2026-10-19
+R007621,B007621,5,"Very professional, came on time.",2026-10-19
+R007624,B007624,5,"Great experience, highly recommended.",2026-10-17
+R007628,B007628,5,"Bohat acha kaam kiya, shukriya!",2026-10-18
+R007641,B007641,2,"Came 2 hours late, very disappointing.",2026-10-19
+R007643,B007643,5,"Very professional, came on time.",2026-10-22
+R007650,B007650,5,Technician was polite and quick.,2026-10-22
+R007654,B007654,2,"Kaam adhoora chhor diya, refund chahiye.",2026-10-22
+R007659,B007659,4,"Very professional, came on time.",2026-10-26
+R007660,B007660,4,Technician was polite and quick.,2026-10-25
+R007662,B007662,4,"Great experience, highly recommended.",2026-10-21
+R007663,B007663,4,"Great experience, highly recommended.",2026-10-21
+R007677,B007677,4,"Bohat acha kaam kiya, shukriya!",2026-10-24
+R007679,B007679,5,Technician was polite and quick.,2026-10-28
+R007684,B007684,5,"Very professional, came on time.",2026-10-29
+R007688,B007688,4,"Bohat acha kaam kiya, shukriya!",2026-10-27
+R007689,B007689,5,Technician was polite and quick.,2026-10-29
+R007696,B007696,3,"Theek tha, aur behtar ho sakta hai.",2026-10-27
+R007697,B007697,2,"Came 2 hours late, very disappointing.",2026-10-26
+R007701,B007701,4,"Very professional, came on time.",2026-10-28
+R007703,B007703,3,"Theek tha, aur behtar ho sakta hai.",2026-10-27
+R007706,B007706,5,"Bohat acha kaam kiya, shukriya!",2026-10-25
+R007707,B007707,1,"Came 2 hours late, very disappointing.",2026-10-28
+R007708,B007708,3,Service was okay.,2026-10-28
+R007710,B007710,3,Service was okay.,2026-10-31
+R007723,B007723,1,"Came 2 hours late, very disappointing.",2026-10-26
+R007725,B007725,1,Overcharged compared to the app price.,2026-10-29
+R007727,B007727,5,Technician was polite and quick.,2026-10-26
+R007728,B007728,4,"Great experience, highly recommended.",2026-10-28
+R007729,B007729,4,Technician was polite and quick.,2026-10-30
+R007730,B007730,2,"Kaam adhoora chhor diya, refund chahiye.",2026-10-31
+R007746,B007746,4,"Very professional, came on time.",2026-10-31
+R007750,B007750,3,"Theek tha, aur behtar ho sakta hai.",2026-11-02
+R007753,B007753,5,"Very professional, came on time.",2026-11-02
+R007762,B007762,2,Overcharged compared to the app price.,2026-11-02
+R007765,B007765,5,"Bohat acha kaam kiya, shukriya!",2026-11-04
+R007771,B007771,2,Booking cancelled without informing me.,2026-10-31
+R007777,B007777,1,"Came 2 hours late, very disappointing.",2026-11-05
+R007779,B007779,5,"Very professional, came on time.",2026-11-01
+R007784,B007784,4,Technician was polite and quick.,2026-11-05
+R007793,B007793,5,"Excellent service, will book again.",2026-11-06
+R007796,B007796,3,"Theek tha, aur behtar ho sakta hai.",2026-11-02
+R007807,B007807,3,Average experience.,2026-11-04
+R007808,B007808,1,"Came 2 hours late, very disappointing.",2026-11-05
+R007811,B007811,5,"Bohat acha kaam kiya, shukriya!",2026-11-04
+R007815,B007815,4,"Excellent service, will book again.",2026-11-09
+R007817,B007817,5,"Excellent service, will book again.",2026-11-09
+R007828,B007828,3,Service was okay.,2026-11-10
+R007830,B007830,5,"Excellent service, will book again.",2026-11-08
+R007831,B007831,5,"Bohat acha kaam kiya, shukriya!",2026-11-09
+R007834,B007834,5,"Great experience, highly recommended.",2026-11-11
+R007836,B007836,3,Service was okay.,2026-11-07
+R007840,B007840,5,"Bohat acha kaam kiya, shukriya!",2026-11-13
+R007842,B007842,5,Technician was polite and quick.,2026-11-14
+R007849,B007849,2,Rude behaviour and poor quality work.,2026-11-10
+R007852,B007852,5,"Very professional, came on time.",2026-11-14
+R007879,B007879,4,Technician was polite and quick.,2026-11-13
+R007880,B007880,4,"Excellent service, will book again.",2026-11-13
+R007883,B007883,4,"Great experience, highly recommended.",2026-11-15
+R007885,B007885,4,"Bohat acha kaam kiya, shukriya!",2026-11-17
+R007894,B007894,3,"Theek tha, aur behtar ho sakta hai.",2026-11-16
+R007897,B007897,5,"Great experience, highly recommended.",2026-11-13
+R007901,B007901,5,"Very professional, came on time.",2026-11-14
+R007903,B007903,5,"Very professional, came on time.",2026-11-13
+R007905,B007905,3,"Theek tha, aur behtar ho sakta hai.",2026-11-15
+R007909,B007909,5,"Bohat acha kaam kiya, shukriya!",2026-11-14
+R007913,B007913,2,Overcharged compared to the app price.,2026-11-16
+R007914,B007914,4,"Excellent service, will book again.",2026-11-21
+R007920,B007920,5,"Excellent service, will book again.",2026-11-20
+R007922,B007922,3,Average experience.,2026-11-18
+R007931,B007931,3,Service was okay.,2026-11-22
+R007940,B007940,4,"Very professional, came on time.",2026-11-19
+R007941,B007941,2,"Kaam adhoora chhor diya, refund chahiye.",2026-11-23
+R007948,B007948,3,Service was okay.,2026-11-24
+R007949,B007949,2,Rude behaviour and poor quality work.,2026-11-22
+R007952,B007952,4,"Great experience, highly recommended.",2026-11-21
+R007958,B007958,3,Service was okay.,2026-11-26
+R007960,B007960,2,Rude behaviour and poor quality work.,2026-11-25
+R007963,B007963,3,Service was okay.,2026-11-21
+R007967,B007967,5,"Very professional, came on time.",2026-11-22
+R007973,B007973,2,Overcharged compared to the app price.,2026-11-26
+R007974,B007974,3,Service was okay.,2026-11-23
+R007976,B007976,4,"Excellent service, will book again.",2026-11-23
+R007978,B007978,5,"Excellent service, will book again.",2026-11-27
+R007979,B007979,5,Technician was polite and quick.,2026-11-28
+R007983,B007983,4,"Excellent service, will book again.",2026-11-27
+R007984,B007984,4,Technician was polite and quick.,2026-11-22
+R007985,B007985,4,"Great experience, highly recommended.",2026-11-23
+R007987,B007987,3,Service was okay.,2026-11-22
+R007989,B007989,5,"Excellent service, will book again.",2026-11-28
+R007991,B007991,4,"Great experience, highly recommended.",2026-11-23
+R007992,B007992,4,"Great experience, highly recommended.",2026-11-29
+R007994,B007994,4,"Bohat acha kaam kiya, shukriya!",2026-11-24
+R007999,B007999,4,Technician was polite and quick.,2026-11-23
+R008001,B008001,5,"Excellent service, will book again.",2026-11-25
+R008002,B008002,4,"Excellent service, will book again.",2026-11-24
+R008003,B008003,5,"Bohat acha kaam kiya, shukriya!",2026-11-28
+R008004,B008004,5,"Bohat acha kaam kiya, shukriya!",2026-11-30
+R008008,B008008,5,"Excellent service, will book again.",2026-11-30
+R008009,B008009,5,"Very professional, came on time.",2026-11-25
+R008012,B008012,5,"Great experience, highly recommended.",2026-11-27
+R008013,B008013,5,"Excellent service, will book again.",2026-11-29
+R008014,B008014,5,Technician was polite and quick.,2026-11-29
+R008016,B008016,4,"Great experience, highly recommended.",2026-11-27
+R008020,B008020,5,"Very professional, came on time.",2026-11-30
+R008021,B008021,4,"Excellent service, will book again.",2026-11-29
+R008028,B008028,1,Booking cancelled without informing me.,2026-12-01
+R008034,B008034,2,Rude behaviour and poor quality work.,2026-12-03
+R008036,B008036,2,"Came 2 hours late, very disappointing.",2026-11-29
+R008037,B008037,5,"Great experience, highly recommended.",2026-11-28
+R008048,B008048,5,Technician was polite and quick.,2026-12-04
+R008050,B008050,3,Average experience.,2026-12-01
+R008055,B008055,4,"Very professional, came on time.",2026-12-06
+R008058,B008058,3,Service was okay.,2026-12-05
+R008059,B008059,5,"Excellent service, will book again.",2026-12-05
+R008064,B008064,4,"Excellent service, will book again.",2026-12-02
+R008068,B008068,4,"Very professional, came on time.",2026-12-04
+R008069,B008069,4,"Very professional, came on time.",2026-12-03
